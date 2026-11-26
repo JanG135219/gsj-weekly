@@ -1,6 +1,12 @@
 {
   "weeks": [
     {
+      "id": "2026-11-26",
+      "from": "2026-11-19",
+      "to": "2026-11-26",
+      "note": "8 new articles appeared. 3 were read in full, 3 from the abstract (PubMed Central returned a browser check for two of them and one has no PMC copy yet), and 2 letters and replies are listed only."
+    },
+    {
       "id": "2026-11-22",
       "from": "2026-11-15",
       "to": "2026-11-22",
@@ -709,6 +715,283 @@
       "studyType": "Reply",
       "topic": "degenerative",
       "published": "2026-11-17",
+      "basis": "listed",
+      "pick": false
+    },
+    {
+      "id": "10.1177-21925682261511482",
+      "week": "2026-11-26",
+      "title": "Tether Breakage after Vertebral Body Tethering: A Systematic Review and Meta-Analysis of Time-dependent Risk and Clinical Consequences",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13793107/",
+      "firstAuthor": "Ogawa TM",
+      "studyType": "Meta-analysis",
+      "topic": "deformity",
+      "published": "2026-11-23",
+      "basis": "abstract",
+      "pick": true,
+      "pickReason": "Gives a time-based breakage figure for tethering that is directly usable when counselling AIS families, even though it could only be read as an abstract.",
+      "summary": "PROSPERO-registered meta-analysis of tether breakage after vertebral body tethering for adolescent idiopathic scoliosis, pooling reconstructed Kaplan–Meier curves from 249 patients (261 curves). Cumulative breakage was 1.2% at 12 months, 18.2% at 24 months and 48.3% at 36 months (95% CI 40.9–56.3%), with alternative models landing at 43–44%. Among patients with a documented break, 17.6% had a reoperation and 11.3% a posterior fusion; breakage went with larger residual curves.",
+      "keyNumber": "48.3%",
+      "keyNumberCaption": "cumulative tether breakage at 36 months (95% CI 40.9–56.3%), up from 18.2% at 24 months.",
+      "evidenceLevel": "III",
+      "strengths": [
+        "Registered protocol and a search of six databases up to August 2026.",
+        "Time-to-event pooling instead of crude proportions, which matters because breakage climbs steeply after year two.",
+        "Frequentist and Bayesian sensitivity models give similar 36-month estimates (about 43–44%).",
+        "Certainty graded with GRADE and reported openly as very low to moderate.",
+        "The authors do not equate a broken tether with a need for further surgery."
+      ],
+      "weaknesses": [
+        "The primary time-to-event synthesis rests on only 249 patients, a small share of the cohorts found.",
+        "Reconstructed curves depend on how each study defined and looked for breakage, and screening protocols differ.",
+        "The link with larger residual curves is an association; the direction of cause cannot be told from pooled data.",
+        "Reviewed from the abstract only, because the full text returned a browser check twice, so heterogeneity, study-level bias and funding could not be checked and no quality grade is given."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261506970",
+      "week": "2026-11-26",
+      "title": "Associations of Psoas-Based and Paraspinal Muscle Measures With Radiographic and Postoperative Outcomes in Adult Spinal Deformity: A Systematic Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13793110/",
+      "firstAuthor": "Lee JH",
+      "studyType": "Systematic review",
+      "topic": "deformity",
+      "published": "2026-11-23",
+      "basis": "abstract",
+      "pick": false,
+      "summary": "Systematic review of 17 studies relating muscle measures to outcomes after adult spinal deformity surgery, with risk of bias judged by QUIPS and a narrative synthesis only. Four studies used psoas or skeletal-muscle-mass surrogates and 13 used paraspinal morphology; none applied consensus sarcopenia criteria and none compared the two approaches in one cohort. Paraspinal measures were more often tied to loss of correction, proximal junctional kyphosis or failure, screw loosening and postoperative imbalance.",
+      "keyNumber": "13 of 17",
+      "keyNumberCaption": "included studies measured paraspinal morphology; only 4 used psoas or muscle-mass surrogates, and none compared the two head to head.",
+      "evidenceLevel": "III",
+      "strengths": [
+        "Four databases searched over a long period (1980 to March 2026).",
+        "A prognosis-specific bias tool (QUIPS) was used.",
+        "The authors stop at saying the relative value of the two measures is undetermined."
+      ],
+      "weaknesses": [
+        "No pooled estimates, so the size of any association is unknown.",
+        "Counting how often a measure was linked to a complication favours whichever measure was studied more often.",
+        "Imaging measures and thresholds differ between studies.",
+        "Reviewed from the abstract only, because the full text returned a browser check twice, so patient numbers, follow-up, bias ratings and funding could not be checked and no quality grade is given."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261511497",
+      "week": "2026-11-26",
+      "title": "Timing of Total Hip Arthroplasty and Lumbar Spinal Fusion in Patients With Hip and Spine Degeneration: A Systematic Review and Meta-Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13793109/",
+      "firstAuthor": "Hamdan K",
+      "studyType": "Meta-analysis",
+      "topic": "degenerative",
+      "published": "2026-11-23",
+      "basis": "fulltext",
+      "pick": true,
+      "pickReason": "The hip-first or spine-first question comes up in every long fusion to the pelvis, and this review shows carefully how little the current data can settle it.",
+      "summary": "Systematic review of 19 retrospective cohorts comparing hip arthroplasty first with lumbar fusion first in patients needing both. In the main pooled analysis of five studies, dislocation risk did not differ by sequence (RR 0.91, 95% CI 0.48–1.72, I² 11.6%), but swapping one cohort for another moved the estimate to RR 2.21 (0.98–5.00) against fusion first. Fracture, infection, loosening, spinal complications and function could not be pooled, and every study was rated at serious risk of bias.",
+      "keyNumber": "RR 0.91",
+      "keyNumberCaption": "dislocation with fusion first against hip first (95% CI 0.48–1.72); the estimate shifted to 2.21 when one cohort was exchanged.",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Protocol",
+          "value": "No registration stated",
+          "tone": "bad"
+        },
+        {
+          "label": "Bias of included studies",
+          "value": "Serious in all 19",
+          "tone": "bad"
+        },
+        {
+          "label": "Statistics",
+          "value": "REML with Hartung–Knapp",
+          "tone": "good"
+        },
+        {
+          "label": "Robustness",
+          "value": "Sensitive to cohort choice",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Duplicate independent screening and ROBINS-I assessment.",
+        "Conservative random-effects method suited to few studies.",
+        "Overlapping Medicare and PearlDiver cohorts were kept apart instead of being double counted.",
+        "Outcomes that could not be pooled honestly were left unpooled.",
+        "The conclusion matches the data: no preferred sequence is established. No funding and no declared conflicts."
+      ],
+      "weaknesses": [
+        "No protocol registration is mentioned, and the eligibility rules were tightened during revision.",
+        "All studies are retrospective with confounding by indication; the more symptomatic joint is usually treated first.",
+        "Fusion length, pelvic fixation and sagittal alignment, the factors that drive dislocation risk, were poorly reported.",
+        "The pooled dislocation result rests on five studies with a wide interval and flips direction with one substitution.",
+        "Publication bias was not assessed, and several counts in the tables do not add up."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/860e/13793109/0b08c6698aae/10.1177_21925682261511497-fig4.webp",
+        "caption": "Figure 4: forest plot of dislocation by surgical sequence.",
+        "credit": "Hamdan et al., Global Spine Journal 2026, CC BY 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261509946",
+      "week": "2026-11-26",
+      "title": "Global Practice Variation and Implementation of Anterior and Anterolateral Thoracic/Thoracolumbar Fracture Surgery: Technical Adoption, Resource Constraints, and Multicenter Readiness",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13793091/",
+      "firstAuthor": "Lewandrowski KU",
+      "studyType": "Surgeon survey",
+      "topic": "trauma",
+      "published": "2026-11-23",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "Web survey of 82 spine surgeons from 22 countries on anterior and anterolateral surgery for T4–L2 fractures, recruited through social media and e-mail with no known denominator. Fewer than half (39, 47.6%) had done such a case in the past five years; among them a left-sided approach was usual (59%) and minimally invasive lateral access was the most used technique (71.8%). Retractor purchase cost was named as a barrier by 64.9%. Results are descriptive only.",
+      "keyNumber": "47.6%",
+      "keyNumberCaption": "of 82 respondents had performed anterior or anterolateral T4–L2 fracture surgery in the past five years.",
+      "evidenceLevel": "V",
+      "quality": "D",
+      "qualityNotes": [
+        {
+          "label": "Sampling",
+          "value": "Convenience, no response rate",
+          "tone": "bad"
+        },
+        {
+          "label": "Sample",
+          "value": "82 surgeons, 39 performers",
+          "tone": "bad"
+        },
+        {
+          "label": "Instrument",
+          "value": "Not validated",
+          "tone": "warn"
+        },
+        {
+          "label": "Reporting",
+          "value": "Limits stated openly",
+          "tone": "good"
+        }
+      ],
+      "strengths": [
+        "Reported against the CROSS survey checklist, with item denominators given.",
+        "No inferential tests were run on cells too small to bear them.",
+        "The authors list the sampling and measurement limits themselves.",
+        "No external funding."
+      ],
+      "weaknesses": [
+        "Network sampling with an unknown number invited, so nonresponse cannot be judged.",
+        "Germany and Brazil supply 40% of respondents; 14 countries have one or two each.",
+        "Country comparisons rest on nine German and five Brazilian performers.",
+        "Self-reported practice with custom, unvalidated questions.",
+        "The 'multicenter readiness' in the title is an expression of interest, not data; one senior author declares extensive industry ties."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5859/13793091/f4231062a65c/10.1177_21925682261509946-fig1.webp",
+        "caption": "Figure 1: survey participation by country of practice.",
+        "credit": "Lewandrowski et al., Global Spine Journal 2026, CC BY-NC-ND 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261511613",
+      "week": "2026-11-26",
+      "title": "Current Trends in Perioperative Opioid Management Amongst Spine Surgeons: An AO Spine International Survey",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13793140/",
+      "firstAuthor": "Coury Whalley J",
+      "studyType": "Surgeon survey",
+      "topic": "other",
+      "published": "2026-11-23",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "Anonymous 30-question e-mail survey of AO Spine members in October 2024, answered by 443 surgeons from 92 countries (about 9.4% of members). Only 17.9% set an opioid dose above which they would not operate and 38.9% require a preoperative reduction, while 65.8% cap postoperative opioids for opioid-naive patients at a median of three weeks. North American, in practice US, surgeons were the strictest on every count (reduction required by 64.3%, postoperative cap by 91.3%); after removing the US, most regional differences were no longer significant.",
+      "keyNumber": "38.9%",
+      "keyNumberCaption": "of surgeons require patients to cut opioids before surgery; 64.3% in North America against 27.3% in Europe and Southern Africa.",
+      "evidenceLevel": "V",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Response rate",
+          "value": "9.4%",
+          "tone": "bad"
+        },
+        {
+          "label": "Reach",
+          "value": "443 surgeons, 92 countries",
+          "tone": "good"
+        },
+        {
+          "label": "Instrument",
+          "value": "No validation described",
+          "tone": "warn"
+        },
+        {
+          "label": "Multiple testing",
+          "value": "Not corrected",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Large international sample covering all five AO Spine regions.",
+        "A known membership denominator, so the response rate can be stated.",
+        "Sensitivity analysis without the dominant country in each region, which shows how much the US drives the findings.",
+        "No funding and no declared conflicts."
+      ],
+      "weaknesses": [
+        "Fewer than one in ten members answered, and 20% of those did not finish.",
+        "Self-reported policy, not actual prescribing or patient outcomes.",
+        "English-only questionnaire with no pilot or validation described.",
+        "Many regional and subgroup tests without correction for multiplicity.",
+        "The dose threshold answer came from only 62 surgeons, with a median of 8 MME per day that is hard to interpret."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261510676",
+      "week": "2026-11-26",
+      "title": "Confirmation of Fusion Superiority of P-15 Peptide Enhanced Bone Graft versus Autograft Control in Transforaminal Lumbar Interbody Fusion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094384/",
+      "firstAuthor": "Arnold PM",
+      "studyType": "RCT, supplemental analysis",
+      "topic": "degenerative",
+      "published": "2026-11-26",
+      "basis": "abstract",
+      "pick": false,
+      "summary": "Supplemental analysis of a 1:1 randomised trial of a P-15 peptide bone graft against local autograft in single-level TLIF with a PEEK cage and pedicle screws for degenerative disc disease. Fusion rates were tested under a gatekeeping plan, after non-inferiority on 24-month composite clinical success and superiority on time to fusion. Kaplan–Meier fusion rates favoured the peptide graft by 30.7, 27.3 and 26.2 percentage points at 6, 12 and 24 months (P<0.0001 each).",
+      "keyNumber": "+26.2 points",
+      "keyNumberCaption": "higher fusion rate with the peptide graft than with local autograft at 24 months (30.7 points at 6 months).",
+      "evidenceLevel": "II",
+      "strengths": [
+        "Randomised comparison against autograft.",
+        "Gatekeeping keeps the fusion comparisons from being tested freely.",
+        "Fusion assessed at three time points with time-to-event methods."
+      ],
+      "weaknesses": [
+        "A supplemental analysis; the abstract does not say whether it was planned before unblinding.",
+        "Sample size, how fusion was judged and by whom are not given in the abstract.",
+        "The clinical endpoint was tested for non-inferiority only, so faster fusion is not shown to help patients.",
+        "A device trial; funding and conflicts are not shown in the abstract and should be checked in the full text.",
+        "No PubMed Central copy yet, so it was reviewed from the abstract only and no quality grade is given."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261513753",
+      "week": "2026-11-26",
+      "title": "Response to Letter to the Editor Regarding “Clinical and Radiological Evaluation Between 3D Printed Titanium Cage and Polyetheretherketone Cage in Anterior Cervical Discectomy and Fusion: A Comparative Study With Mid-Term Follow-Up”",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085390/",
+      "firstAuthor": "Wang S",
+      "studyType": "Reply",
+      "topic": "degenerative",
+      "published": "2026-11-25",
+      "basis": "listed",
+      "pick": false
+    },
+    {
+      "id": "10.1177-21925682261511938",
+      "week": "2026-11-26",
+      "title": "Letter to the Editor Regarding “Maintenance Inhaled Corticosteroid Use Is Associated with Increased Revision Risk in Asthmatic Patients Undergoing Lumbar Fusion”",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13796264/",
+      "firstAuthor": "Zhang P",
+      "studyType": "Letter",
+      "topic": "degenerative",
+      "published": "2026-11-24",
       "basis": "listed",
       "pick": false
     }
