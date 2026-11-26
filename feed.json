@@ -1,0 +1,716 @@
+{
+  "weeks": [
+    {
+      "id": "2026-11-22",
+      "from": "2026-11-15",
+      "to": "2026-11-22",
+      "note": "17 articles appeared this week. 11 were read in full, 1 from its abstract, and 5 letters and replies are listed only. Reviewed on 25 November for the week ending Sunday 22 November."
+    }
+  ],
+  "articles": [
+    {
+      "id": "10.1177-21925682261509583",
+      "week": "2026-11-22",
+      "title": "Shorter Versus Longer Fusion in Adult Spinal Deformity Surgery: Proximal Junctional Fracture Risk and Patient Selection",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13777778/",
+      "firstAuthor": "Kawabata A",
+      "studyType": "Retrospective cohort",
+      "topic": "deformity",
+      "published": "2026-11-17",
+      "basis": "fulltext",
+      "pick": true,
+      "pickReason": "Directly informs where to stop proximally in older deformity patients, and is honest about what the data can't show.",
+      "summary": "Single-centre Japanese cohort of 324 deformity patients aged 65 or older, comparing an upper instrumented vertebra at T11–L1 with T8–T10 over a mean 4.8 years. Stopping at the thoracolumbar junction went with more proximal junctional fractures (40.3% vs 28.3%) and more fracture-related revisions (16.8% vs 5.9%, OR 3.25). In 100 propensity-matched pairs the direction held but the estimate became imprecise (OR 2.33, 95% CI 0.84–7.41).",
+      "keyNumber": "16.8%",
+      "keyNumberCaption": "fracture-related revision with a UIV at T11–L1, against 5.9% at T8–T10. After matching, the difference was no longer statistically secure.",
+      "evidenceLevel": "III",
+      "quality": "B",
+      "qualityNotes": [
+        {
+          "label": "Confounding",
+          "value": "Moderate",
+          "tone": "warn"
+        },
+        {
+          "label": "Follow-up",
+          "value": "4.8 years mean",
+          "tone": "good"
+        },
+        {
+          "label": "Precision",
+          "value": "Matched CI crosses 1",
+          "tone": "warn"
+        },
+        {
+          "label": "Setting",
+          "value": "Single centre",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Large cohort for this question, with a mean follow-up of nearly five years.",
+        "Death is handled as a competing risk, which matters in patients over 65.",
+        "Matching includes frailty, bone quality and preoperative alignment, not only demographics.",
+        "The authors report the imprecise matched result openly and call the T12/L1 finding exploratory.",
+        "No external funding and no declared conflicts."
+      ],
+      "weaknesses": [
+        "Surgeons chose the upper level, so sicker or frailer patients may have been steered to shorter constructs.",
+        "Matching kept fewer than half of the T8–T10 patients, so the matched result covers only part of the cohort.",
+        "Results changed with the specification of the propensity model.",
+        "Fractures were counted on radiographs with no angular threshold and whether or not they caused symptoms.",
+        "One institution in Japan, so technique and patient mix may not transfer."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d244/13777778/8e3d9cfd143a/10.1177_21925682261509583-fig1.webp",
+        "caption": "Figure 1: cumulative incidence of junctional fracture and of fracture-related revision by upper level.",
+        "credit": "Kawabata et al., Global Spine Journal 2026, CC BY 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261509537",
+      "week": "2026-11-22",
+      "title": "Long-Term Outcomes in NF1 Scoliosis Without Apparent Dystrophic Features After Posterior Spinal Fusion: A Minimum 5-Year Retrospective Cohort Study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13773857/",
+      "firstAuthor": "Shao X",
+      "studyType": "Retrospective cohort",
+      "topic": "deformity",
+      "published": "2026-11-16",
+      "basis": "fulltext",
+      "pick": true,
+      "pickReason": "Rare five-year data showing that NF1 curves that look non-dystrophic still fail often.",
+      "summary": "72 patients aged 8 to 18 with NF1 scoliosis and no apparent dystrophic features, fused posteriorly at one Shanghai centre and followed for at least five years. Almost a third had an adverse outcome: adding-on in 17, implant failure in 14, revision in 12 and dystrophic transformation in 11. Subtle preoperative dystrophic change (OR 6.23) and stopping short of the stable vertebra (OR 3.76) were the two risk factors.",
+      "keyNumber": "30.6%",
+      "keyNumberCaption": "of patients (22 of 72) had dystrophic transformation, adding-on, implant failure or revision within five years.",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Sample",
+          "value": "72 patients, 22 events",
+          "tone": "warn"
+        },
+        {
+          "label": "Follow-up",
+          "value": "5 years minimum",
+          "tone": "good"
+        },
+        {
+          "label": "Model",
+          "value": "Calibration not tested",
+          "tone": "warn"
+        },
+        {
+          "label": "Setting",
+          "value": "Single centre",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Minimum five-year follow-up in a rare, well-defined group.",
+        "Patient-reported outcomes (SRS-22) are reported alongside radiographs.",
+        "Bootstrap validation of the risk model.",
+        "The stable-vertebra finding gives a concrete rule for choosing the distal level."
+      ],
+      "weaknesses": [
+        "Only 22 events support a multivariable model, so the odds ratios are unstable (wide intervals).",
+        "The definition of subtle dystrophic change is broad and includes a bone-density Z-score below −1.",
+        "BMP was given selectively to higher-risk patients, which muddies the graft comparison.",
+        "MEK inhibitor use was not standardised or analysed.",
+        "SRS-22 was measured at only two time points."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/43e3/13773857/f9d9b5c372dd/10.1177_21925682261509537-fig1.webp",
+        "caption": "Figure 1: revision-free survival by subtle dystrophic change, distal level, graft and age.",
+        "credit": "Shao et al., Global Spine Journal 2026, CC BY 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261509579",
+      "week": "2026-11-22",
+      "title": "Postoperative Complication Timing and Residual Risk after Anterior Cervical Discectomy and Fusion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13773870/",
+      "firstAuthor": "Salman SG",
+      "studyType": "Registry cohort",
+      "topic": "degenerative",
+      "published": "2026-11-16",
+      "basis": "fulltext",
+      "pick": true,
+      "pickReason": "Puts numbers on when the dangerous ACDF complications happen, which is what a discharge discussion needs.",
+      "summary": "112,642 elective ACDFs from the NSQIP registry, 2012 to 2024. A serious airway or haematoma event occurred in 0.9%. The chance of a later event among patients still event-free fell below 0.5% by day 3 and below 0.25% by day 7, but took until day 14 in patients aged 75 or older. Of the haematomas with known timing, 43.1% happened after discharge.",
+      "keyNumber": "43.1%",
+      "keyNumberCaption": "of haematomas needing reoperation (229 of 531 with known timing) occurred after the patient had gone home.",
+      "evidenceLevel": "III",
+      "quality": "B",
+      "qualityNotes": [
+        {
+          "label": "Sample",
+          "value": "112,642 procedures",
+          "tone": "good"
+        },
+        {
+          "label": "Follow-up",
+          "value": "30 days only",
+          "tone": "warn"
+        },
+        {
+          "label": "Outcome capture",
+          "value": "Lower bound",
+          "tone": "warn"
+        },
+        {
+          "label": "Causal claim",
+          "value": "None made",
+          "tone": "good"
+        }
+      ],
+      "strengths": [
+        "Very large national sample over twelve years.",
+        "Competing-risk method with death as a competing event.",
+        "The residual-risk measure answers the practical question of how much risk is left on a given day.",
+        "The authors state clearly that this describes timing and does not define a safe discharge time."
+      ],
+      "weaknesses": [
+        "Follow-up stops at 30 days.",
+        "Haematoma is recorded only when it led to reoperation, so true incidence is higher.",
+        "Timing is in whole days, so events on the day of discharge can't be ordered.",
+        "Free-standing ambulatory centres are not in the registry, which is where same-day ACDF is growing.",
+        "No hospital or surgeon identifiers, so practice differences can't be adjusted for."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0d5c/13773870/7faff0dcd89c/10.1177_21925682261509579-fig5.webp",
+        "caption": "Figure 5: residual risk of a serious event by postoperative day across patient groups.",
+        "credit": "Salman et al., Global Spine Journal 2026, CC BY 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261511575",
+      "week": "2026-11-22",
+      "title": "Preoperative Cervical Epidural Steroid Injection Within Three Months of ACDF Is Associated with Increased Long-Term Pseudoarthrosis and Reoperation Rates: A Propensity Matched Retrospective Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781836/",
+      "firstAuthor": "Pignataro J",
+      "studyType": "Database cohort",
+      "topic": "degenerative",
+      "published": "2026-11-18",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "TriNetX database study of single-level ACDF with 1,193 matched patients per group. An epidural steroid injection in the three months before surgery went with more coded pseudarthrosis (13.3% vs 8.7%, RR 1.53) and more reoperation at five years (3.9% vs 2.2%). Injections given earlier than three months before surgery showed no difference.",
+      "keyNumber": "13.3%",
+      "keyNumberCaption": "coded pseudarthrosis after an injection within three months of ACDF, against 8.7% without one.",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Confounding",
+          "value": "By indication",
+          "tone": "bad"
+        },
+        {
+          "label": "Outcome",
+          "value": "Diagnosis code only",
+          "tone": "warn"
+        },
+        {
+          "label": "Sample",
+          "value": "1,193 per group",
+          "tone": "good"
+        },
+        {
+          "label": "Timing gradient",
+          "value": "Present",
+          "tone": "good"
+        }
+      ],
+      "strengths": [
+        "Large matched cohorts with outcomes out to five years.",
+        "Only the under-three-month window shows the effect, which argues against a general injection-patient bias.",
+        "No funding and no declared conflicts."
+      ],
+      "weaknesses": [
+        "Patients injected shortly before surgery probably had worse or more persistent symptoms.",
+        "Pseudarthrosis comes from a billing code, not from imaging.",
+        "No data on graft, plating, number of injections, steroid type or dose.",
+        "Type 2 diabetes stayed unbalanced after matching.",
+        "The study period is not stated."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/12a0/13781836/351d3b40992c/10.1177_21925682261511575-fig2.webp",
+        "caption": "Figure 2: time to pseudarthrosis in injected and control patients.",
+        "credit": "Pignataro et al., Global Spine Journal 2026, CC BY 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261509580",
+      "week": "2026-11-22",
+      "title": "The Impact of Glucagon-Like Peptide-1 Receptor Agonist Use on Clinical Outcomes After Spinal Surgery: A Systematic Review and Meta-Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13773864/",
+      "firstAuthor": "Xu X",
+      "studyType": "Meta-analysis",
+      "topic": "degenerative",
+      "published": "2026-11-16",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "Pools 36 retrospective cohorts with 435,085 patients. GLP-1 agonist use went with less pseudarthrosis from six months onward (RR 0.65 at one year) and fewer revisions at some time points, but with more hypoglycaemia and adjacent segment disease. The authors rate the certainty as very low and say the data can't separate a drug effect from weight loss, glycaemic control or confounding.",
+      "keyNumber": "RR 0.65",
+      "keyNumberCaption": "for pseudarthrosis at one year with GLP-1 agonist use (95% CI 0.61–0.69). Certainty of evidence: very low.",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Certainty (GRADE)",
+          "value": "Very low",
+          "tone": "bad"
+        },
+        {
+          "label": "Overlap",
+          "value": "Shared US databases",
+          "tone": "bad"
+        },
+        {
+          "label": "Heterogeneity",
+          "value": "I² up to 96%",
+          "tone": "warn"
+        },
+        {
+          "label": "Protocol",
+          "value": "PROSPERO registered",
+          "tone": "good"
+        }
+      ],
+      "strengths": [
+        "Prospectively registered, with risk-of-bias and GRADE assessment.",
+        "Very large pooled sample.",
+        "Conclusions are restrained and match the evidence."
+      ],
+      "weaknesses": [
+        "Every included study is retrospective.",
+        "32 of 36 studies draw on national or multicentre US databases, so the same patients may be counted more than once.",
+        "Pseudarthrosis is mostly claims-based.",
+        "Different studies feed different time points, so the time course can't be read as a trend.",
+        "Dose, duration, adherence and weight change were rarely available."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c69/13773864/908d52460841/10.1177_21925682261509580-fig2.webp",
+        "caption": "Figure 2: forest plot of pseudarthrosis by follow-up interval.",
+        "credit": "Xu et al., Global Spine Journal 2026, CC BY-NC-ND 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261508430",
+      "week": "2026-11-22",
+      "title": "Postoperative Opioid Prescribing in Older Adults: A Comparison of Academic and Non-academic Centers Following Short-Segment Lumbar Surgery",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13773865/",
+      "firstAuthor": "Kaghazchi A",
+      "studyType": "Database cohort",
+      "topic": "degenerative",
+      "published": "2026-11-16",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "TriNetX study of patients aged 65 or older after short-segment lumbar surgery, 3,404 matched per group. Academic centres had more orders for CYP2D6-dependent and stronger opioids at three to six months (19.8% vs 16.0%), while non-academic centres had more CYP2D6-independent orders later. The outcome is whether any order was documented, with no dose or duration.",
+      "keyNumber": "19.8%",
+      "keyNumberCaption": "of academic-centre patients had a CYP2D6-dependent opioid order at three to six months, against 16.0% at non-academic centres.",
+      "evidenceLevel": "III",
+      "quality": "D",
+      "qualityNotes": [
+        {
+          "label": "Outcome",
+          "value": "Any order, no dose",
+          "tone": "bad"
+        },
+        {
+          "label": "Confounding",
+          "value": "Case mix unadjusted",
+          "tone": "bad"
+        },
+        {
+          "label": "Comparisons",
+          "value": "Many, small effects",
+          "tone": "warn"
+        },
+        {
+          "label": "Sample",
+          "value": "3,404 per group",
+          "tone": "good"
+        }
+      ],
+      "strengths": [
+        "Large matched cohorts in an age group that is often under-studied.",
+        "Preoperative analgesic use is part of the matching."
+      ],
+      "weaknesses": [
+        "An order is not a dispensed or consumed opioid, and dose and duration are unknown.",
+        "Refills can't be told apart from new prescriptions, and the reason for the prescription is unknown.",
+        "Academic status means university affiliation only, with no adjustment for hospital clustering.",
+        "The three time windows were analysed as separate queries of different length.",
+        "The funding statement and the acknowledgments disagree about support.",
+        "The clinical meaning of the differences is unclear."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261508473",
+      "week": "2026-11-22",
+      "title": "Three-Dimensional Computed Tomography Navigation and Cage-Endplate Precision in L5-S1 Oblique Lateral Interbody Fusion: A Multicenter Propensity-Matched Study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13773861/",
+      "firstAuthor": "Zhang X",
+      "studyType": "Multicentre cohort",
+      "topic": "technique",
+      "published": "2026-11-16",
+      "basis": "abstract",
+      "pick": false,
+      "summary": "207 matched pairs having L5-S1 oblique lateral interbody fusion with CT navigation or fluoroscopy. Navigation gave more accurate cage placement and fewer early endplate injuries (14.0% vs 32.4%, OR 0.34). There was no significant difference in 90-day complications, 12-month fusion or patient-reported outcomes.",
+      "keyNumber": "14.0%",
+      "keyNumberCaption": "early endplate injury with navigation, against 32.4% with fluoroscopy. Clinical outcomes did not differ.",
+      "evidenceLevel": "III",
+      "strengths": [
+        "Multicentre, with propensity matching.",
+        "Interobserver agreement for the angle measurements was high (ICC above 0.98).",
+        "The authors do not claim a clinical benefit."
+      ],
+      "weaknesses": [
+        "Retrospective, so the choice of navigation was not random.",
+        "The main benefit is an imaging finding, not a patient outcome.",
+        "Reviewed from the abstract only, so limitations, funding and blinding of the readers could not be checked and no quality grade is given."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261504976",
+      "week": "2026-11-22",
+      "title": "Biomechanical Comparison of Composite versus Screw-Rod Fixation for Posterior C5-C6 Fusion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13777771/",
+      "firstAuthor": "Wadhwa H",
+      "studyType": "Cadaver study",
+      "topic": "technique",
+      "published": "2026-11-17",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "Six cadaveric C4–C7 spines tested natively, with lateral mass screws and rods, and with a dental composite and plate bonded to the lamina. Both constructs reduced flexion-extension and axial rotation, and the composite reduced axial rotation more than screws. The composite failed at 7.1 N·m in flexion by cracking off intact bone.",
+      "keyNumber": "7.1 N·m",
+      "keyNumberCaption": "flexion load at which the composite construct failed. The screw-rod construct was not tested to failure.",
+      "evidenceLevel": "V",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Specimens",
+          "value": "6 cadavers",
+          "tone": "warn"
+        },
+        {
+          "label": "Test order",
+          "value": "Fixed, composite last",
+          "tone": "warn"
+        },
+        {
+          "label": "Failure test",
+          "value": "Composite only",
+          "tone": "bad"
+        },
+        {
+          "label": "Method",
+          "value": "6-axis robot",
+          "tone": "good"
+        }
+      ],
+      "strengths": [
+        "Each specimen serves as its own control.",
+        "Robotic six-degree-of-freedom testing with correction for multiple comparisons.",
+        "A new idea for patients whose bone won't hold screws."
+      ],
+      "weaknesses": [
+        "Six specimens, with no bone density reported.",
+        "The same test order for every specimen, so earlier testing may have loosened the spine.",
+        "Load of 1 N·m is below the usual 1.5 to 2.0 N·m.",
+        "Failure strength is compared with historical screw data, not measured.",
+        "Tested on intact lamina and dry bone, which a laminectomy patient and a wet surgical field don't offer.",
+        "No fatigue testing, and the composite is not approved for this use."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9918/13777771/9b4fe5c75ed3/10.1177_21925682261504976-fig5.webp",
+        "caption": "Figure 5: axial rotation in the native, composite and screw-rod states.",
+        "credit": "Wadhwa et al., Global Spine Journal 2026, CC BY-NC-ND 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261508002",
+      "week": "2026-11-22",
+      "title": "Classification-Dependent Prevalence of Lumbosacral Transitional Vertebrae on Whole-Spine CT: Castellvi vs. Jenkins in a Polish Trauma Cohort",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13785166/",
+      "firstAuthor": "Jankowski J",
+      "studyType": "CT cohort",
+      "topic": "basic",
+      "published": "2026-11-19",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "499 consecutive adult trauma patients with whole-spine CT at one Polish centre. Only 67.9% had standard C7-T12-L5-S5 segmentation, and 14 patterns were found. A lumbosacral transitional vertebra was present in 26.9% by Castellvi but in 92.6% by Jenkins, mainly because of the Jenkins distance-based type I.",
+      "keyNumber": "92.6%",
+      "keyNumberCaption": "had a transitional vertebra by the Jenkins system, against 26.9% by Castellvi, in the same 499 scans.",
+      "evidenceLevel": "III",
+      "quality": "B",
+      "qualityNotes": [
+        {
+          "label": "Sample",
+          "value": "499 consecutive scans",
+          "tone": "good"
+        },
+        {
+          "label": "Agreement",
+          "value": "Kappa 0.72 to 0.78",
+          "tone": "good"
+        },
+        {
+          "label": "Population",
+          "value": "Trauma, mostly male",
+          "tone": "warn"
+        },
+        {
+          "label": "Clinical data",
+          "value": "None",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Whole-spine CT allows vertebrae to be counted from the top, which lumbar imaging can't do.",
+        "A second blinded neurosurgeon re-read all 499 scans.",
+        "Shows that a classification catching nine in ten people can't discriminate much.",
+        "No funding and no declared conflicts."
+      ],
+      "weaknesses": [
+        "Trauma patients at one centre, predominantly male.",
+        "No symptoms recorded, so nothing can be said about Bertolotti syndrome.",
+        "Two of the three primary readers were medical students, working with a neurosurgeon.",
+        "100 of 599 scans were excluded.",
+        "Reproducibility of the distance measurement itself was not tested."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2646/13785166/8ddd43207510/10.1177_21925682261508002-fig4.webp",
+        "caption": "Figure 4: spinal variants found, with counts and percentages.",
+        "credit": "Jankowski et al., Global Spine Journal 2026, CC BY 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261509536",
+      "week": "2026-11-22",
+      "title": "Differential Performance of Cervical Vertebral Bone Quality Score and Hounsfield Units Across High-Density Lipoprotein Cholesterol Levels",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13773868/",
+      "firstAuthor": "Wang Y",
+      "studyType": "Retrospective cohort",
+      "topic": "basic",
+      "published": "2026-11-16",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "622 patients with cervical myelopathy at one Chinese centre, comparing the MRI-based cervical VBQ score with CT Hounsfield units against DEXA. Higher HDL cholesterol went with impaired bone quality and with a higher VBQ score. In patients above the median HDL level, VBQ identified impaired bone quality better than Hounsfield units (AUC 0.816 vs 0.740).",
+      "keyNumber": "0.816",
+      "keyNumberCaption": "AUC of the cervical VBQ score in patients with high HDL cholesterol, against 0.740 for Hounsfield units.",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Reference test",
+          "value": "Lumbar and hip DEXA",
+          "tone": "warn"
+        },
+        {
+          "label": "Cut-off",
+          "value": "Cohort median",
+          "tone": "warn"
+        },
+        {
+          "label": "Sample",
+          "value": "622 patients",
+          "tone": "good"
+        },
+        {
+          "label": "Setting",
+          "value": "Single centre",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Reasonably large consecutive series with MRI, CT and DEXA in every patient.",
+        "Interaction tested on a continuous scale with bootstrap validation, not only in subgroups."
+      ],
+      "weaknesses": [
+        "Cervical markers are judged against lumbar and femoral DEXA, which may not reflect cervical bone.",
+        "The high-HDL group is defined by the cohort median, which has no clinical basis.",
+        "Patients on lipid-lowering or osteoporosis drugs were excluded, which removes many real-world patients.",
+        "The proposed marrow-fat mechanism was not measured.",
+        "No link to screw loosening, subsidence or any surgical outcome."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/20e3/13773868/e7af6174c3e0/10.1177_21925682261509536-fig4.webp",
+        "caption": "Figure 4: discrimination of VBQ and Hounsfield units across HDL groups.",
+        "credit": "Wang et al., Global Spine Journal 2026, CC BY-NC-ND 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261511573",
+      "week": "2026-11-22",
+      "title": "From the Inpatient Unit to the Same-Day Discharge Suite: A Historical Narrative of Outpatient Spine Surgery in the United States",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13789005/",
+      "firstAuthor": "Silber B",
+      "studyType": "Narrative review",
+      "topic": "other",
+      "published": "2026-11-21",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "Traces the move to outpatient spine surgery in the United States through five phases: microsurgery in the 1970s, outpatient discectomy series, the growth of ambulatory surgery centres, enhanced-recovery protocols and the pandemic. The authors argue that financial incentives repeatedly came before patient-centred evidence, and say themselves that this reading is interpretive.",
+      "keyNumber": "193%",
+      "keyNumberCaption": "rise in Medicare outpatient spine surgery claims between 2010 and 2021.",
+      "evidenceLevel": "V",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Design",
+          "value": "Narrative, not systematic",
+          "tone": "warn"
+        },
+        {
+          "label": "Source selection",
+          "value": "Authors' judgement",
+          "tone": "warn"
+        },
+        {
+          "label": "Scope",
+          "value": "United States only",
+          "tone": "warn"
+        },
+        {
+          "label": "Reporting",
+          "value": "SANRA checklist",
+          "tone": "good"
+        }
+      ],
+      "strengths": [
+        "Clear, well-organised account with concrete policy dates and figures.",
+        "Follows the SANRA checklist for narrative reviews.",
+        "Open about the limits of its central argument."
+      ],
+      "weaknesses": [
+        "Sources were chosen for historical relevance, with no quality appraisal.",
+        "The claim that money led and evidence followed rests on timing, not on analysis.",
+        "United States only, so of limited use for other health systems.",
+        "The complication rates quoted for inpatients and outpatients are heavily affected by patient selection."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b8a2/13789005/4602d8bddf61/10.1177_21925682261511573-fig1.webp",
+        "caption": "Figure 1: timeline of the five eras, 1977 to 2023.",
+        "credit": "Silber et al., Global Spine Journal 2026, CC BY 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261509531",
+      "week": "2026-11-22",
+      "title": "Presentation and Neurosurgical Management of Double Crush Syndrome: A Systematic Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13773863/",
+      "firstAuthor": "Sbaih OI",
+      "studyType": "Systematic review",
+      "topic": "other",
+      "published": "2026-11-15",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "Qualitative review of 24 studies on nerve compression at two sites along the same pathway. Decompressing both sites in the upper limb, usually in one operation, was consistently followed by better strength and function scores. Lower-limb results were mixed, and diagnostic criteria varied widely between studies.",
+      "keyNumber": "24 studies",
+      "keyNumberCaption": "with more than 25,000 patients in total. Roughly 24,000 of them come from one claims-database study.",
+      "evidenceLevel": "IV",
+      "quality": "D",
+      "qualityNotes": [
+        {
+          "label": "Protocol",
+          "value": "Not registered",
+          "tone": "bad"
+        },
+        {
+          "label": "Bias assessment",
+          "value": "Results not reported",
+          "tone": "bad"
+        },
+        {
+          "label": "Pooling",
+          "value": "None possible",
+          "tone": "warn"
+        },
+        {
+          "label": "Screening",
+          "value": "Two reviewers",
+          "tone": "good"
+        }
+      ],
+      "strengths": [
+        "PRISMA-based search across three databases with dual screening.",
+        "Covers lower-limb double crush, which is rarely reviewed.",
+        "Useful map of how differently the condition is diagnosed."
+      ],
+      "weaknesses": [
+        "The review was not registered in advance.",
+        "Risk of bias was assessed but per-study results are not shown.",
+        "Mostly small retrospective series at evidence level III or IV.",
+        "The headline patient count is a sum of enrolments dominated by one claims study, with possible overlap.",
+        "No pooled estimate, so the size of the benefit is unknown."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/45fc/13773863/ed81eaea9cd7/10.1177_21925682261509531-fig2.webp",
+        "caption": "Figure 2: upper-extremity double crush syndrome.",
+        "credit": "Sbaih et al., Global Spine Journal 2026, CC BY 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261511598",
+      "week": "2026-11-22",
+      "title": "Letter to the Editor Regarding “Intervertebral Disc Abnormalities on MRI in Thoracolumbar High-Energy and Fragility Fractures Treated with the SpineJack®-System: A Secondary Analysis of a Single-Centre Cohort”",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13785169/",
+      "firstAuthor": "Wu P",
+      "studyType": "Letter",
+      "topic": "trauma",
+      "published": "2026-11-19",
+      "basis": "listed",
+      "pick": false
+    },
+    {
+      "id": "10.1177-21925682261509622",
+      "week": "2026-11-22",
+      "title": "Letter to the Editor: Impact of Preoperative Chronic Opioid Use on Postoperative Outcomes Following Lumbar Fusion: A Nationwide Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781839/",
+      "firstAuthor": "Hao P",
+      "studyType": "Letter",
+      "topic": "degenerative",
+      "published": "2026-11-17",
+      "basis": "listed",
+      "pick": false
+    },
+    {
+      "id": "10.1177-21925682261509623",
+      "week": "2026-11-22",
+      "title": "Reply to Letter to the Editor: Impact of Preoperative Chronic Opioid Use on Postoperative Outcomes Following Lumbar Fusion: A Nationwide Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781835/",
+      "firstAuthor": "Hulliel AF",
+      "studyType": "Reply",
+      "topic": "degenerative",
+      "published": "2026-11-17",
+      "basis": "listed",
+      "pick": false
+    },
+    {
+      "id": "10.1177-21925682261507691",
+      "week": "2026-11-22",
+      "title": "Epidural Steroid Injection and Lumbar Fusion: Is a Three-Month Delay Supported?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781841/",
+      "firstAuthor": "Mou L",
+      "studyType": "Letter",
+      "topic": "degenerative",
+      "published": "2026-11-17",
+      "basis": "listed",
+      "pick": false
+    },
+    {
+      "id": "10.1177-21925682261507692",
+      "week": "2026-11-22",
+      "title": "Response to Letter to the Editor: “Timing Matters: Preoperative Lumbar Epidural Steroid Injection and Long-Term Outcomes Following Single-Level Posterior Lumbar Fusion”",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781840/",
+      "firstAuthor": "Miller M",
+      "studyType": "Reply",
+      "topic": "degenerative",
+      "published": "2026-11-17",
+      "basis": "listed",
+      "pick": false
+    }
+  ]
+}
