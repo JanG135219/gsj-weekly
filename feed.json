@@ -1,6 +1,12 @@
 {
   "weeks": [
     {
+      "id": "2026-11-29",
+      "from": "2026-11-22",
+      "to": "2026-11-29",
+      "note": "10 new articles appeared. 4 were read in full, 1 from the abstract (no PubMed Central copy yet), and 5 letters and replies are listed only."
+    },
+    {
       "id": "2026-11-26",
       "from": "2026-11-19",
       "to": "2026-11-26",
@@ -992,6 +998,319 @@
       "studyType": "Letter",
       "topic": "degenerative",
       "published": "2026-11-24",
+      "basis": "listed",
+      "pick": false
+    },
+    {
+      "id": "10.1177-21925682261512691",
+      "week": "2026-11-29",
+      "title": "Iatrogenic Positional Pressure Injury During Posterior Spinal Surgery: A Pressure Mapping Pilot Study for Risk Mitigation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814882/",
+      "firstAuthor": "Levy HA",
+      "studyType": "Prospective volunteer simulation (pilot)",
+      "topic": "technique",
+      "published": "2026-11-27",
+      "basis": "fulltext",
+      "pick": true,
+      "pickReason": "No deformity paper this week, but this is the one that touches a long prone deformity case directly: how pad layout and table airplaning change chest and thigh interface pressure.",
+      "summary": "Five awake healthy volunteers of deliberately varied habitus were positioned prone on a ProAxis and a Jackson table with a pressure mat over the chest and hip/thigh pads, while pad layout, knee flexion and table flexion, extension and lateral tilt (airplaning) were varied. A combined hip/thigh pad gave lower peak thigh pressure than separate pads (107 vs 150 mmHg), a thigh pad shifted about two inches caudally lowered peak pressure, and airplaning to 20° raised peak thigh pressure from 108 to 156 mmHg. Table flexion and extension and deeper knee flexion made no consistent difference.",
+      "keyNumber": "156 mmHg",
+      "keyNumberCaption": "peak hip/thigh interface pressure at 20° of airplaning, against 108 mmHg with the table level (p = 0.007).",
+      "evidenceLevel": "IV",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Sample",
+          "value": "5 volunteers",
+          "tone": "bad"
+        },
+        {
+          "label": "Clinical realism",
+          "value": "Awake, no surgery",
+          "tone": "warn"
+        },
+        {
+          "label": "Statistics",
+          "value": "Unpaired, uncorrected",
+          "tone": "warn"
+        },
+        {
+          "label": "Reporting",
+          "value": "Text and tables disagree",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Asks a practical question with a direct, objective measurement at the two pads that matter.",
+        "Tests the manoeuvres actually used in theatre: pad position, split versus combined pads, knee flexion, hinge flexion and extension, and airplaning in 10° steps.",
+        "Volunteers were chosen to span BMI from the normal range to over 40.",
+        "No funding and no declared conflicts; IRB approval and written consent."
+      ],
+      "weaknesses": [
+        "Five people; the bilateral chest pad finding rests on a single female volunteer.",
+        "Awake volunteers with muscle tone, no anaesthesia, paralysis, hypotension or operative duration, and no shear measurement.",
+        "Many comparisons with no correction, and cohort-level tests look unpaired although the data are repeated within the same people.",
+        "Internal inconsistencies: standard-position peak thigh pressure is 131 mmHg in the text and 139 in the table, one volunteer's direction of effect is reversed between text and table, and the abstract calls all airplaning effects significant although peak pressure at 10° was p = 0.059.",
+        "Injury thresholds come from rat models, and no clinical outcome (rhabdomyolysis, skin injury, neuropathy) was measured."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1e2d/13814882/75486cd6f71f/10.1177_21925682261512691-fig2.webp",
+        "caption": "Figure 2: representative pressure maps of the chest pad and the thigh pad.",
+        "credit": "Levy et al., Global Spine Journal 2026, CC BY 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261514387",
+      "week": "2026-11-29",
+      "title": "Early Mortality, Operative Utilization, and Limitations of Comparative Evidence in Geriatric Traumatic Cervical Spinal Cord Injury: A Systematic Review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814889/",
+      "firstAuthor": "Scarsbrook MW",
+      "studyType": "Systematic review with exploratory meta-analysis",
+      "topic": "trauma",
+      "published": "2026-11-27",
+      "basis": "fulltext",
+      "pick": true,
+      "pickReason": "A careful, self-critical review that gives a usable in-hospital mortality figure for patients over 65 with cervical cord injury and shows why the operative-versus-conservative question is still open.",
+      "summary": "Systematic review (PubMed, Scopus, EMBASE, 2000 to January 2026) of 13 reports on traumatic cervical spinal cord injury in patients aged 65 or older, with overlapping registry cohorts removed before pooling. In-hospital mortality across three non-overlapping cohorts (26,488 patients) was 19.4%, rising to 60.7% in a separate complete-injury cohort; about 55% were operated on, with wide variation between cohorts (I² 93.5%). The four comparative studies conflict and carry moderate-to-serious risk of bias, so the authors did not pool operative against non-operative treatment.",
+      "keyNumber": "19.4%",
+      "keyNumberCaption": "pooled in-hospital mortality in three non-overlapping cohorts (Hartung-Knapp 95% CI 18.4–20.5%); 60.7% in the complete-injury cohort.",
+      "evidenceLevel": "III",
+      "quality": "B",
+      "qualityNotes": [
+        {
+          "label": "Protocol",
+          "value": "Not registered",
+          "tone": "warn"
+        },
+        {
+          "label": "Overlap handling",
+          "value": "Explicit",
+          "tone": "good"
+        },
+        {
+          "label": "Bias in comparisons",
+          "value": "Moderate to serious",
+          "tone": "bad"
+        },
+        {
+          "label": "Certainty grading",
+          "value": "No GRADE",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Librarian-built search of three databases with dual independent screening.",
+        "Registry overlap (six Japanese reports from one database, nested US trauma registry reports) is identified and kept out of the pooled estimates, with sensitivity analyses shown.",
+        "Bias assessed with both the Newcastle-Ottawa Scale and ROBINS-I.",
+        "The authors refuse to pool operative against non-operative results and label their meta-analysis exploratory.",
+        "No funding and no declared conflicts."
+      ],
+      "weaknesses": [
+        "Not registered, and the protocol was not published.",
+        "The mortality estimate rests on three cohorts and is dominated by one US registry whose death definition included withdrawal of life support and discharge to hospice.",
+        "Comparative studies suffer from confounding by indication, no frailty adjustment and survivorship-to-surgery bias.",
+        "Operative rates vary too much between cohorts for the pooled 54.9% to mean much.",
+        "English-language studies only, no publication-bias or GRADE assessment, and complications and long-term outcomes are reported too unevenly to summarise."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7cda/13814889/31e7971328d8/10.1177_21925682261514387-fig2.webp",
+        "caption": "Figure 2: early mortality by study, time window and injury type, with the pooled in-hospital estimate.",
+        "credit": "Scarsbrook et al., Global Spine Journal 2026, CC BY 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261504441",
+      "week": "2026-11-29",
+      "title": "Comparison of Outcomes Between Single-Level Cervical Disc Arthroplasty and Anterior Cervical Discectomy and Fusion in Nicotine-Dependent Patients",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814894/",
+      "firstAuthor": "Hirpara A",
+      "studyType": "Retrospective propensity-matched database cohort",
+      "topic": "degenerative",
+      "published": "2026-11-27",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "TriNetX database study of nicotine-dependent patients aged 18 to 60 having primary single-level surgery, with 1,422 arthroplasty patients matched 1:1 to fusion patients on demographics, comorbidity, substance use and cervical diagnosis. Fusion went with more 90-day readmission (3.7% vs 1.5%) and dysphagia (5.1% vs 3.2%), more patients receiving opioid prescriptions at every time point to two years, and more cervical reoperation at five years (7.4% vs 4.1%, OR 1.88). Coded implant failure at five years did not differ (1.5% vs 1.8%).",
+      "keyNumber": "7.4% vs 4.1%",
+      "keyNumberCaption": "any cervical reoperation within 5 years, fusion against arthroplasty (OR 1.88, 95% CI 1.35–2.61).",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Selection",
+          "value": "Asymmetric exclusions",
+          "tone": "bad"
+        },
+        {
+          "label": "Matching balance",
+          "value": "All SMD < 0.1",
+          "tone": "good"
+        },
+        {
+          "label": "Follow-up completeness",
+          "value": "Not stated",
+          "tone": "warn"
+        },
+        {
+          "label": "Outcomes",
+          "value": "Billing codes only",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Large matched groups for a question that trials have largely excluded smokers from.",
+        "Matching includes the cervical diagnosis and substance-use disorders, and balance after matching is good on every listed variable.",
+        "Reoperation is followed to five years.",
+        "No funding and no declared conflicts."
+      ],
+      "weaknesses": [
+        "Surgeons chose the procedure, and facet disease, stenosis pattern, operated level and symptom severity are not in the data.",
+        "Extra exclusions were applied to the fusion group only, and only about a quarter of fusion patients survived matching, so the comparison covers a narrow, selected slice.",
+        "Nicotine dependence is a diagnosis code with no dose, duration or current status.",
+        "Surgery dates, median follow-up and loss to follow-up are not reported, and care outside the network is invisible.",
+        "Opioid results count prescriptions, not use, and mean prescriptions per patient did not differ after one month; many tests with no correction."
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ba40/13814894/a24792e51a96/10.1177_21925682261504441-fig1.webp",
+        "caption": "Figure 1: how the two cohorts were built, with inclusion and exclusion criteria.",
+        "credit": "Hirpara et al., Global Spine Journal 2026, CC BY-NC-ND 4.0."
+      }
+    },
+    {
+      "id": "10.1177-21925682261513706",
+      "week": "2026-11-29",
+      "title": "Obstructive Sleep Apnea and Upper Aerodigestive Complications after Single- and Multilevel ACDF: A National Propensity-Matched Cohort Study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814887/",
+      "firstAuthor": "Cummings C",
+      "studyType": "Retrospective propensity-matched database cohort",
+      "topic": "degenerative",
+      "published": "2026-11-27",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "PearlDiver claims study (2010–2022) of adults having ACDF, matching patients with coded obstructive sleep apnoea to those without on age, sex, comorbidity index, BMI category and tobacco: 6,022 pairs for single-level and 66,779 pairs for multilevel surgery. After multilevel ACDF, sleep apnoea went with slightly more dysphagia, dysphonia, vocal cord paralysis or swallow studies combined (11.9% vs 11.1%, adjusted OR 1.12); the single-level difference was not significant, and there was no interaction with surgical extent. Patients with CPAP claims had somewhat fewer such events after multilevel surgery (OR 0.91).",
+      "keyNumber": "0.8 points",
+      "keyNumberCaption": "absolute excess of upper aerodigestive complications with sleep apnoea after multilevel ACDF (11.9% vs 11.1%), a number needed to harm of about 125.",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Sample",
+          "value": "66,779 pairs",
+          "tone": "good"
+        },
+        {
+          "label": "Matching",
+          "value": "5 variables only",
+          "tone": "warn"
+        },
+        {
+          "label": "Effect size",
+          "value": "Very small",
+          "tone": "warn"
+        },
+        {
+          "label": "Outcomes",
+          "value": "Claims codes",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Very large national sample with two years of continuous enrolment required after surgery.",
+        "Patients with prior dysphagia, tumour, infection or trauma were excluded.",
+        "The authors report the absolute difference and number needed to harm, and test formally for an interaction with surgical extent.",
+        "No funding and no declared conflicts."
+      ],
+      "weaknesses": [
+        "Matched on five variables only; some baseline differences remained and individual balance statistics could not be exported.",
+        "Levels operated, retraction time, approach side, revision status and steroid use are unknown.",
+        "The effect is tiny and statistically significant mainly because of sample size; at 30 days the direction was reversed, with fewer events in the sleep apnoea group.",
+        "Sleep apnoea and CPAP are identified from claims, with no severity or adherence, and undiagnosed apnoea sits in the control group.",
+        "About 92% of cases were coded multilevel, far from usual practice, which raises doubt about the coding; many outcomes and subgroups with no correction."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261509576",
+      "week": "2026-11-29",
+      "title": "Mapping Invasiveness in Metastatic Spinal Tumor Surgery: A Scoping Review of Operative Surrogates",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104801/",
+      "firstAuthor": "De la Garza Ramos R",
+      "studyType": "Scoping review",
+      "topic": "tumor",
+      "published": "2026-11-28",
+      "basis": "abstract",
+      "pick": false,
+      "summary": "Scoping review from the AO Spine Knowledge Forum Tumor of how operative invasiveness has been described in surgery for spinal metastases, searching PubMed/MEDLINE from 2009 to February 2024. The 78 included articles (86,353 patients) used operative variables that the authors sorted into eleven categories, with no accepted framework for measuring invasiveness, and most links to outcome came from univariable analyses. The authors call for an invasiveness framework to be developed and validated.",
+      "keyNumber": "78 articles",
+      "keyNumberCaption": "covering 86,353 patients, with operative variables in eleven categories and no shared definition of invasiveness.",
+      "evidenceLevel": "V",
+      "strengths": [
+        "Written by an international expert group in spinal oncology.",
+        "Broad base of 78 articles.",
+        "Identifies a real gap: no agreed way to grade how invasive a metastatic spine operation is."
+      ],
+      "weaknesses": [
+        "A single database was searched, and the search ended in February 2024.",
+        "Most reported associations are univariable, so they are open to confounding.",
+        "A scoping review maps the literature and gives no pooled estimate.",
+        "Reviewed from the abstract only, because there is no PubMed Central copy yet, so methods, funding and conflicts could not be checked and no quality grade is given."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261514095",
+      "week": "2026-11-29",
+      "title": "Comment on “Association of Arm Pain, Neck Pain, and Numbness Improvement With Patient Satisfaction During Pharmacological Treatment for Cervical Spine Disorders: A Prospective Multicenter Cohort Study”",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814878/",
+      "firstAuthor": "Li L",
+      "studyType": "Letter",
+      "topic": "degenerative",
+      "published": "2026-11-26",
+      "basis": "listed",
+      "pick": false
+    },
+    {
+      "id": "10.1177-21925682261513089",
+      "week": "2026-11-29",
+      "title": "Comment on “Anterior-Only Stabilization of Traumatic Subaxial Cervical Spine Injuries: Why Constructs Fail and Why Most Survive-A Systematic Review”",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814888/",
+      "firstAuthor": "Muthu S",
+      "studyType": "Letter",
+      "topic": "trauma",
+      "published": "2026-11-26",
+      "basis": "listed",
+      "pick": false
+    },
+    {
+      "id": "10.1177-21925682261513093",
+      "week": "2026-11-29",
+      "title": "Reply to the Letter to the Editor: Comment on “Anterior-Only Stabilization of Traumatic Subaxial Cervical Spine Injuries: Why Constructs Fail and Why Most Survive-A Systematic Review”",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814875/",
+      "firstAuthor": "Aly MM",
+      "studyType": "Reply",
+      "topic": "trauma",
+      "published": "2026-11-26",
+      "basis": "listed",
+      "pick": false
+    },
+    {
+      "id": "10.1177-21925682261513757",
+      "week": "2026-11-29",
+      "title": "Letter to “Clinical and Radiological Evaluation Between 3D-Printed Titanium Cage and Polyetheretherketone Cage in Anterior Cervical Discectomy and Fusion: A Comparative Study With Mid-Term Follow-Up”",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814874/",
+      "firstAuthor": "Gu S",
+      "studyType": "Letter",
+      "topic": "degenerative",
+      "published": "2026-11-26",
+      "basis": "listed",
+      "pick": false
+    },
+    {
+      "id": "10.1177-21925682261514098",
+      "week": "2026-11-29",
+      "title": "Response to Letter to the Editor Mortality and Serial Radiographic Evolution in Older Adults with Isolated Type II Odontoid Fractures: A 15-Year Single-Center Cohort Study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812002/",
+      "firstAuthor": "Gewiess J",
+      "studyType": "Reply",
+      "topic": "trauma",
+      "published": "2026-11-26",
       "basis": "listed",
       "pick": false
     }
