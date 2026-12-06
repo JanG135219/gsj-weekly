@@ -1,6 +1,12 @@
 {
   "weeks": [
     {
+      "id": "2026-12-06",
+      "from": "2026-11-29",
+      "to": "2026-12-06",
+      "note": "8 new articles appeared: 7 were read in full (including one letter), 1 from the abstract (no PubMed Central copy yet), and none are listed only; no figures are attached because the PubMed Central pages could not be opened in this run."
+    },
+    {
       "id": "2026-11-29",
       "from": "2026-11-22",
       "to": "2026-11-29",
@@ -1313,6 +1319,376 @@
       "published": "2026-11-26",
       "basis": "listed",
       "pick": false
+    },
+    {
+      "id": "10.1177-21925682261514393",
+      "week": "2026-12-06",
+      "title": "Outcome-Based Validation of the Alignment and Compensation (AC) Classification for Predicting Mechanical Complications After Surgery for High-Grade Spondylolisthesis: A Multicenter Cohort Study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820091/",
+      "firstAuthor": "Compagnone D",
+      "studyType": "Retrospective cohort (two centres)",
+      "topic": "deformity",
+      "published": "2026-11-30",
+      "basis": "fulltext",
+      "pick": true,
+      "pickReason": "Treats high-grade spondylolisthesis as a lumbosacral kyphosis problem and offers a concrete angular target instead of slip reduction, although from only nine events.",
+      "summary": "Two Italian centres reviewed 43 consecutive patients (15 under 18 years) operated for L5 high-grade spondylolisthesis, with at least 2 years of follow-up, and asked whether the AC type on the first standing postoperative film predicts CT-confirmed mechanical failure needing revision. Failure occurred in 2 of 24 patients left in Type 1 and 7 of 19 with residual malalignment (OR 6.42, 95% CI 1.31–47.9), reaching 6 of 9 in Types 3–4. A postoperative Dubousset lumbosacral angle of 98° or more separated Type 1 from the rest (AUC 0.91), whereas the amount of slip reduction did not (AUC 0.61).",
+      "keyNumber": "36.8% vs 8.3%",
+      "keyNumberCaption": "revision for mechanical failure with residual malalignment (AC Type 2–4) against postoperative Type 1; 9 events in 43 patients.",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Sample",
+          "value": "43 patients, 9 events",
+          "tone": "bad"
+        },
+        {
+          "label": "Outcome",
+          "value": "CT-confirmed, all revised",
+          "tone": "good"
+        },
+        {
+          "label": "Confounding",
+          "value": "One covariate at a time",
+          "tone": "warn"
+        },
+        {
+          "label": "Independence",
+          "value": "Developers of the classification",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Consecutive patients from a prospectively kept registry, with the classification assigned on the first standing film before any failure occurred.",
+        "A hard endpoint: every counted complication was confirmed on CT and led to revision.",
+        "Two observers measured blind to outcome, and a Firth-penalised model gave a similar estimate (OR 5.40).",
+        "Mean follow-up of 63 months, and all events fell within the common 24-month window used for the survival analysis.",
+        "The authors call the findings exploratory and disclose their own role in creating the classification."
+      ],
+      "weaknesses": [
+        "Nine events: the confidence interval runs from 1.3 to 48, and no real multivariable adjustment was possible.",
+        "The lumbosacral angle is itself part of the AC classification, so its high AUC for predicting Type 1 is partly circular, and the 98° cut-off was derived and tested in the same 43 patients.",
+        "Four of seven L4–S1 fusions failed and these patients had worse deformity at baseline; no one had pelvic fixation, so construct choice is tangled up with alignment.",
+        "Children and adults, reduction and in situ fusion, and two centres are pooled.",
+        "No patient-reported outcomes, and suspicion-driven CT may miss silent failures.",
+        "Four authors developed the classification; independent validation is still missing.",
+        "Funding and conflict statements were not in the text I could retrieve."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261515663",
+      "week": "2026-12-06",
+      "title": "Convex-Dominant Neuromuscular Control and Enhanced Common Synaptic Input During Sustained Contraction in Adolescents With Thoracolumbar or Lumbar Idiopathic Scoliosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137594/",
+      "firstAuthor": "Liu C",
+      "studyType": "Cross-sectional study with healthy controls",
+      "topic": "deformity",
+      "published": "2026-12-04",
+      "basis": "abstract",
+      "pick": false,
+      "summary": "High-density surface EMG over the L1–L5 paraspinals in 28 adolescents with a thoracolumbar or lumbar major curve and 18 healthy controls during an 80-second isometric back extension. The scoliosis group showed convex-dominant activation with more myoelectric fatigue on the convex side, and higher delta-band coherence between the two sides, which the authors read as stronger shared low-frequency drive to both paraspinal motor neuron pools.",
+      "keyNumber": "28 vs 18",
+      "keyNumberCaption": "adolescents with scoliosis against healthy controls; the abstract gives no effect sizes.",
+      "evidenceLevel": "III",
+      "strengths": [
+        "High-density EMG with several complementary measures of activation and fatigue.",
+        "A curve-type-specific sample (thoracolumbar or lumbar major curves) and a healthy control group."
+      ],
+      "weaknesses": [
+        "Small groups, and the abstract reports direction and significance only, without magnitudes.",
+        "Cross-sectional, so it cannot say whether the asymmetry drives the curve or follows from it.",
+        "Curve magnitude, bracing status and matching of controls are not given in the abstract.",
+        "Reviewed from the abstract only, because there is no PubMed Central copy yet, so methods, funding and conflicts could not be checked and no quality grade is given."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261513751",
+      "week": "2026-12-06",
+      "title": "Impact of Surgical Timing on Neurological Recovery, Complication, and Length of Stay in Traumatic Cervical Spinal Cord Injury: A Systematic Review and Meta-Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820085/",
+      "firstAuthor": "Hadi BA",
+      "studyType": "Systematic review and meta-analysis",
+      "topic": "trauma",
+      "published": "2026-11-30",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "PROSPERO-registered review of early versus later decompression in adult traumatic cervical cord injury, with 24 hours pre-specified as the primary cut-off. Eight small studies (546 patients; seven observational, one quasi-randomised) were found; in the three that used 24 hours (259 patients), earlier surgery went with more patients gaining at least one ASIA grade (RR 1.41, 95% CI 1.07–1.86, low certainty). Stay was about 6 days shorter and complications did not differ, both at very low certainty, and nothing could be said about ultra-early surgery.",
+      "keyNumber": "RR 1.41",
+      "keyNumberCaption": "for at least one ASIA grade of improvement with decompression within 24 hours (95% CI 1.07–1.86; 3 studies, 259 patients; low certainty).",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Evidence base",
+          "value": "8 small studies, 3 in primary",
+          "tone": "bad"
+        },
+        {
+          "label": "Search",
+          "value": "Narrow; key cohorts absent",
+          "tone": "warn"
+        },
+        {
+          "label": "Certainty",
+          "value": "GRADE low to very low",
+          "tone": "warn"
+        },
+        {
+          "label": "Pooling",
+          "value": "Thresholds kept separate",
+          "tone": "good"
+        }
+      ],
+      "strengths": [
+        "Registered protocol, PRISMA reporting and GRADE ratings for each outcome.",
+        "Refuses to pool across incompatible definitions of 'early' (5 to 48 hours) and explains why an I² of 0% does not rescue that.",
+        "Re-appraises the one self-described randomised trial as quasi-randomised and at high risk of bias.",
+        "Sensitivity analyses for the primary contrast, and conclusions worded to match the low certainty."
+      ],
+      "weaknesses": [
+        "Only three studies and 259 patients carry the main result; the large prospective cohorts and pooled analyses that underpin current guidelines are discussed but not among the included studies, which suggests the search strings (tied to ASIA-grade wording) were too narrow.",
+        "More than half the weight of the primary analysis comes from one cohort that the authors themselves describe as conservatively managed and atypical for an early-versus-late surgical comparison.",
+        "Allocation followed arrival time and clinical judgement in every study, and no pooled estimate is adjusted for baseline severity.",
+        "The complications analysis counts the same patients in several subgroups (812 observations from 340 patients) and mixes events from nausea to death.",
+        "Length of stay combines hospital and ICU days, with one study entered twice.",
+        "Newcastle-Ottawa ratings look generous for small retrospective cohorts.",
+        "Funding and conflict statements were not in the text I could retrieve."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261510314",
+      "week": "2026-12-06",
+      "title": "Postoperative Changes in Physical Activity and Self-Reported Disability in the First Year After Decompression Surgery in Patients With Symptomatic Lumbar Spinal Stenosis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820093/",
+      "firstAuthor": "Thurnheer C",
+      "studyType": "Prospective cohort",
+      "topic": "degenerative",
+      "published": "2026-11-30",
+      "basis": "fulltext",
+      "pick": true,
+      "pickReason": "Objective wrist accelerometry shows that a large fall in ODI after stenosis surgery barely moves real-world activity, a useful check on what our PROMs actually capture.",
+      "summary": "Swiss prospective study in which 75 patients with lumbar stenosis (47 decompression alone, 28 with instrumented fusion) wore a wrist accelerometer for 9 days before surgery and at 6 and 12 months. ODI fell from 27 to 9, yet peak cadence rose by only 4 steps/min and daily steps by about 540 (borderline), with overall activity volume and intensity unchanged and still roughly 0.6–0.7 SD below age- and sex-matched healthy references. Change in ODI tracked change in steps and cadence only weakly.",
+      "keyNumber": "+539 steps/day",
+      "keyNumberCaption": "at 1 year (95% CI 9–1069, P = .046) alongside an 18-point drop in ODI; overall activity volume and intensity did not change.",
+      "evidenceLevel": "II",
+      "quality": "B",
+      "qualityNotes": [
+        {
+          "label": "Design",
+          "value": "Prospective, registered",
+          "tone": "good"
+        },
+        {
+          "label": "Measurement",
+          "value": "Objective accelerometry",
+          "tone": "good"
+        },
+        {
+          "label": "Attrition",
+          "value": "22% lost, more disabled",
+          "tone": "warn"
+        },
+        {
+          "label": "Multiplicity",
+          "value": "No correction",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Prospective and registered, with free-living device data instead of recall or laboratory walking tests.",
+        "Four activity measures and comparison with age- and sex-matched healthy reference values.",
+        "Missing 6-month data handled by multiple imputation, with available-case and complete-case analyses giving the same picture.",
+        "Non-completers are compared with completers and the resulting bias is stated.",
+        "Interpretation is restrained: the step-count result is flagged as fragile."
+      ],
+      "weaknesses": [
+        "21 of 96 operated patients were not analysed, and they were more disabled at baseline, so the sample leans towards milder cases (baseline ODI 27).",
+        "Excluding walking-aid users, BMI above 35 and previous back surgery limits transfer to a typical stenosis population.",
+        "No unoperated comparison group, so seasonal or natural change cannot be separated from the effect of surgery.",
+        "Decompression alone and decompression with fusion are mixed; the subgroup difference in activity is exploratory and confounded by indication.",
+        "Wrist devices under-record cycling and similar activity; fear of movement, rehabilitation and comorbidity were not measured.",
+        "Many outcomes and models without adjustment for multiple testing.",
+        "Funding and conflict statements were not in the text I could retrieve."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261514383",
+      "week": "2026-12-06",
+      "title": "Preoperative Acute Depressive Episodes Are Associated With Increased Healthcare Utilization and Opioid Prescription Filling Following Lumbar Discectomy: A Propensity Score Matched Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833756/",
+      "firstAuthor": "Martinazzi BJ",
+      "studyType": "Retrospective database cohort (propensity-matched)",
+      "topic": "degenerative",
+      "published": "2026-12-02",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "TriNetX analysis of adults having single-level lumbar discectomy between 2015 and 2025, comparing those with a depressive-episode code (F32) in the month before surgery with matched non-depressed controls (about 2,100–2,400 pairs) and with matched recurrent major depression. Against controls, the recently depressed group had more admissions or emergency visits at 1 year (29.1% vs 20.2%, RR 1.44) and slightly more opioid fills (73.4% vs 68.1%). Against recurrent depression, early utilisation was higher but the gap closed by 1 year.",
+      "keyNumber": "29.1% vs 20.2%",
+      "keyNumberCaption": "any admission or emergency visit within 1 year, recent depressive episode against matched controls (RR 1.44, 95% CI 1.30–1.60).",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Sample",
+          "value": "About 2,300 matched pairs",
+          "tone": "good"
+        },
+        {
+          "label": "Exposure",
+          "value": "ICD codes, not symptoms",
+          "tone": "warn"
+        },
+        {
+          "label": "Outcome",
+          "value": "Admissions may include index stay",
+          "tone": "bad"
+        },
+        {
+          "label": "Confounding",
+          "value": "Unmeasured severity",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Large multi-institution sample with matching on a wide set of comorbidities and prior medication classes, all SMDs below 0.1.",
+        "Asks a new question: timing of the depressive episode, not only a history of depression.",
+        "Two comparison groups and four time windows.",
+        "An unusually frank limitations section."
+      ],
+      "weaknesses": [
+        "'Acute' means only that an F32 code was recorded in the month before surgery; earlier episodes were not excluded and symptom severity is unknown.",
+        "The admission outcome did not exclude the index hospitalisation, so it is not a readmission rate and may partly reflect a longer first stay.",
+        "Over 99% of every cohort had some prior opioid record, so baseline opioid use is effectively unadjusted and opioid-naive patients cannot be separated.",
+        "Pain, disability, indication, socioeconomic status and prior utilisation were not available for matching.",
+        "The opioid difference against controls is small in absolute terms (5 points), and the very large gap against recurrent depression (66% vs 38% at 30 days) is unexplained and suggests the cohorts differ in ways matching did not capture.",
+        "Statistics ignored the matched pairing, and dozens of comparisons were made without correction.",
+        "Care outside participating organisations is invisible; fills are not consumption.",
+        "Funding and conflict statements were not in the text I could retrieve."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261513722",
+      "week": "2026-12-06",
+      "title": "Intraoperative Cost Variability Within Anterior Cervical Fusion and Disc Replacement Using Impact Scores: A Single-Center Retrospective Study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820092/",
+      "firstAuthor": "Addington MR",
+      "studyType": "Retrospective matched cohort (cost analysis)",
+      "topic": "other",
+      "published": "2026-11-30",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "One US centre matched 53 ACDF to 53 disc replacements (one or two levels, four surgeons) and expressed each supply category as a share of the case's supply cost, to see how much that mix varies within each operation. The ACDF mix moved far more from case to case (median compositional deviation 14.0 vs 4.1 percentage points at one level), spread across plate, cage, graft, drill and haemostat choices, while in arthroplasty the disc alone made up about 90% of supply cost. In dollars the spread was similar (SD $327 vs $283), and once the main implant was removed the remaining mix varied at least as much in arthroplasty.",
+      "keyNumber": "14.0 vs 4.1",
+      "keyNumberCaption": "percentage points of supply cost that would have to shift to match the average case, single-level ACDF against disc replacement (difference 9.9, 95% CI 6.3–13.8).",
+      "evidenceLevel": "III",
+      "quality": "B",
+      "qualityNotes": [
+        {
+          "label": "Setting",
+          "value": "One centre, four surgeons",
+          "tone": "warn"
+        },
+        {
+          "label": "Robustness",
+          "value": "Many sensitivity checks",
+          "tone": "good"
+        },
+        {
+          "label": "Outcomes",
+          "value": "None measured",
+          "tone": "bad"
+        },
+        {
+          "label": "Reporting",
+          "value": "Transparent, STROBE",
+          "tone": "good"
+        }
+      ],
+      "strengths": [
+        "Clear pre-stated hypothesis and a price-independent metric, so the result does not depend on local contract prices as a whole.",
+        "Tests whether the finding is an artefact: categories collapsed, primary implant removed, unmatched cohort, within-surgeon and leave-one-surgeon-out analyses.",
+        "Reports openly that the contrast shrinks sharply, and partly reverses, once the dominant implant is taken out.",
+        "Uses acquisition cost, not charges, with time-driven costing for staff.",
+        "Practical conclusion: surgeon-level feedback for ACDF, contract negotiation for arthroplasty."
+      ],
+      "weaknesses": [
+        "Much of the headline contrast is structural: an operation built from one implant worth 90% of the bill cannot vary much in composition.",
+        "No clinical outcomes, so it cannot say whether the cheaper choices are equally good.",
+        "53 pairs from four surgeons at one institution; diagnosis coding was coarse and differed between groups.",
+        "Matching to arthroplasty candidates selected a younger, healthier ACDF group than usual, and 28 of 81 arthroplasty cases were unmatched.",
+        "Supply items were categorised by a language model with unblinded surgeon review (20 of 570 changed).",
+        "Funding and conflict statements were not in the text I could retrieve."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261513736",
+      "week": "2026-12-06",
+      "title": "From Learning Curve to Curriculum: A Narrative Review of Approach-Stratified Evidence and Staged Training in Endoscopic Spine Surgery",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833750/",
+      "firstAuthor": "Kim JS",
+      "studyType": "Narrative review with expert panel",
+      "topic": "technique",
+      "published": "2026-12-02",
+      "basis": "fulltext",
+      "pick": true,
+      "pickReason": "Shows that endoscopic operating time plateaus at about 20 cases while complication risk needs about 40, which is the argument for not judging readiness by speed.",
+      "summary": "A 43-surgeon panel from 24 countries reviews learning-curve evidence for endoscopic lumbar surgery, anchored on one registered meta-analysis stratified by approach, and proposes a four-stage curriculum (cognitive task analysis, simulation, modular supervision, graded complexity). Estimated first-case complication risk was 25.1% transforaminal, 18.5% biportal and 8.1% interlaminar; operating time got through 80% of its curve in about 20 cases, but complication risk needed about 42–43. The panel favours the interlaminar corridor as the starting platform and defers case thresholds to a Delphi study.",
+      "keyNumber": "20 vs 42 cases",
+      "keyNumberCaption": "to get through 80% of the learning curve for operating time against complication risk in transforaminal endoscopic discectomy.",
+      "evidenceLevel": "V",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Method",
+          "value": "Narrative, not systematic",
+          "tone": "warn"
+        },
+        {
+          "label": "Evidence base",
+          "value": "One anchoring meta-analysis",
+          "tone": "warn"
+        },
+        {
+          "label": "Consensus",
+          "value": "No formal process",
+          "tone": "warn"
+        },
+        {
+          "label": "Transparency",
+          "value": "Opinion clearly labelled",
+          "tone": "good"
+        }
+      ],
+      "strengths": [
+        "Search strings, dates and hit counts are reported, which is unusual for a narrative review.",
+        "Separates what comes from the literature from what is panel opinion, and says no Delphi or voting took place.",
+        "A broad panel, with 31 of 43 authors practising outside Asia.",
+        "Warns that differences between approaches may reflect case selection and not the corridor itself.",
+        "Declines to set credentialing numbers without a consensus process."
+      ],
+      "weaknesses": [
+        "The quantitative message rests on a single meta-analysis of case series that models complications against case number only, with wide intervals (first-case transforaminal risk 11–46%).",
+        "No case-mix adjustment, so the advice to start with the interlaminar route may partly reflect easier L5–S1 paracentral discs.",
+        "No screening flow, no appraisal of included studies, no registration.",
+        "The four-stage framework is untested, and evidence that simulation transfers to theatre comes from one trial in medical students.",
+        "Several of the training programmes described are run by the authors themselves.",
+        "Funding and conflict statements were not in the text I could retrieve."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261515722",
+      "week": "2026-12-06",
+      "title": "Toward Domain Expert-Driven Benchmarks for Vision-Language Models",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13833731/",
+      "firstAuthor": "Kikuchi T",
+      "studyType": "Letter",
+      "topic": "other",
+      "published": "2026-12-02",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "Letter from radiologists on a recent GSJ study that tested a general-purpose vision-language model for grading lumbar foraminal stenosis on MRI. They argue that a single fixed-format grading task plays to the strength of dedicated algorithms and hides what general models might add or get wrong (incidental findings, fabricated findings), and that prompts, pipelines and scoring should be released as a reusable benchmark with safeguards against training-data leakage.",
+      "evidenceLevel": "V"
     }
   ]
 }
