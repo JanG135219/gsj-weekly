@@ -1,6 +1,12 @@
 {
   "weeks": [
     {
+      "id": "2026-12-13",
+      "from": "2026-12-06",
+      "to": "2026-12-13",
+      "note": "8 new articles appeared: 5 were read in full, 2 from the abstract (no PubMed Central copy yet), and 1 corrigendum is listed only; none is a deformity paper, and no figures are attached because the PubMed Central pages could not be opened in this run (full texts were read through the PubMed connector, which carries no figure addresses)."
+    },
+    {
       "id": "2026-12-06",
       "from": "2026-11-29",
       "to": "2026-12-06",
@@ -1689,6 +1695,343 @@
       "pick": false,
       "summary": "Letter from radiologists on a recent GSJ study that tested a general-purpose vision-language model for grading lumbar foraminal stenosis on MRI. They argue that a single fixed-format grading task plays to the strength of dedicated algorithms and hides what general models might add or get wrong (incidental findings, fabricated findings), and that prompts, pipelines and scoring should be released as a reusable benchmark with safeguards against training-data leakage.",
       "evidenceLevel": "V"
+    },
+    {
+      "id": "10.1177-21925682261516054",
+      "week": "2026-12-13",
+      "title": "Cage Position, Immediate Endplate Injury, and Subsequent Subsidence Progression After Expandable Transforaminal Lumbar Interbody Fusion: A Serial CT Study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844547/",
+      "firstAuthor": "Kumamaru H",
+      "studyType": "Retrospective cohort (serial CT)",
+      "topic": "degenerative",
+      "published": "2026-12-06",
+      "basis": "fulltext",
+      "pick": true,
+      "pickReason": "The most directly usable paper of the week for anyone placing expandable interbody cages: an endplate breach on the day-1 CT flags the levels that keep sinking, and it tracks with how the cage sits, not with how far it was expanded.",
+      "summary": "Single-centre Japanese series of 162 patients (194 levels, mean age 73) who had one- or two-level TLIF with one straight titanium expandable cage and CT before surgery, on day 1 and at 12 months. Endplate injury was already visible on day 1 at 27.3% of levels; those levels went on to sink a further 2 mm or more in 58.5% of cases against 14.2% without injury (adjusted OR 8.38, 95% CI 3.85–18.21). Coronal tilt of the cage (OR 1.12 per degree) and a more posterior cage tip were tied to immediate injury, while expansion height was not; patients with 12-month subsidence had more fusion failure (21.2% vs 3.1%) and all four mechanical revisions.",
+      "keyNumber": "58.5%",
+      "keyNumberCaption": "of levels with endplate injury on the day-1 CT sank a further 2 mm or more by 12 months, against 14.2% of levels without injury.",
+      "evidenceLevel": "III",
+      "quality": "B",
+      "qualityNotes": [
+        {
+          "label": "Imaging",
+          "value": "Thin-slice CT at 3 time points",
+          "tone": "good"
+        },
+        {
+          "label": "Confounding",
+          "value": "Position and injury read on the same scan",
+          "tone": "warn"
+        },
+        {
+          "label": "Attrition",
+          "value": "16 of 208 lost to imaging or follow-up",
+          "tone": "good"
+        },
+        {
+          "label": "Setting",
+          "value": "Single centre, one cage design",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Complete serial CT in every included patient, which separates damage done at insertion from later sinking.",
+        "Mixed-effects models account for two levels in the same patient.",
+        "Blinded readers with substantial agreement before consensus (Gwet's AC1 0.71–0.74).",
+        "Bone quality is handled with Hounsfield units and, in a supplementary analysis, the VBQ score.",
+        "One implant and one grafting protocol throughout, so the technique is uniform."
+      ],
+      "weaknesses": [
+        "Cage position and endplate injury were measured on the same day-1 scan, so a collapsed endplate may itself have tilted the cage; the direction of cause is open.",
+        "No static-cage comparison group, so nothing here is specific to expandable cages.",
+        "Elderly cohort from one centre with a single cage model; deformity corrections and fusions of three or more levels were excluded.",
+        "Fusion failure and revision analyses are unadjusted and rest on 17 and 4 events; patient-reported outcomes were not corrected for multiple testing.",
+        "Twelve months of follow-up only.",
+        "Funding and conflict-of-interest statements were not part of the text available in this run."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261517220",
+      "week": "2026-12-13",
+      "title": "Industry Funding and Outcome Reporting in Single-Level Cervical Disc Arthroplasty Versus Anterior Cervical Discectomy and Fusion: A Systematic Review and Meta-Analysis of Randomized Controlled Trials With Funding-and Device-Stratified Analyses",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13851789/",
+      "firstAuthor": "Muthu S",
+      "studyType": "Systematic review and meta-analysis of RCTs",
+      "topic": "degenerative",
+      "published": "2026-12-09",
+      "basis": "fulltext",
+      "pick": true,
+      "pickReason": "A careful meta-analysis that counts each arthroplasty trial once and shows how much of the apparent evidence is the same patients reported repeatedly.",
+      "summary": "Asks whether the advantage of single-level cervical disc arthroplasty over ACDF depends on who paid for the trial. Thirty-four reports collapsed to 16 randomised trials (10 industry-funded, 6 investigator-initiated), each contributing one dataset per outcome. Arthroplasty had fewer overall reoperations (OR 0.52, 95% CI 0.33–0.82) and adjacent-level reoperations (OR 0.37), with no clinically relevant difference in NDI or pain; no outcome showed effect modification by funding, and the five independent trials also favoured arthroplasty for reoperation (OR 0.24, 0.08–0.72).",
+      "keyNumber": "OR 0.52",
+      "keyNumberCaption": "overall reoperation after arthroplasty against ACDF across 14 trials (95% CI 0.33–0.82, moderate certainty); 0.24 in the five investigator-initiated trials.",
+      "evidenceLevel": "I",
+      "quality": "B",
+      "qualityNotes": [
+        {
+          "label": "Protocol",
+          "value": "PROSPERO-registered, PRISMA 2020",
+          "tone": "good"
+        },
+        {
+          "label": "Unit of analysis",
+          "value": "One dataset per trial",
+          "tone": "good"
+        },
+        {
+          "label": "Independent evidence",
+          "value": "6 small trials, 32–120 patients",
+          "tone": "warn"
+        },
+        {
+          "label": "Blinding in trials",
+          "value": "Absent in all but one",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Overlapping publications are linked to their parent trial, so no patient is counted twice; a sensitivity analysis shows that counting every report makes three null outcomes look significant.",
+        "Funding and device subgroups were pre-specified, with formal interaction tests.",
+        "RoB 2 and GRADE applied per outcome, and continuous outcomes harmonised and read against MCIDs.",
+        "Reoperation results hold across estimators, leave-one-out analyses and exclusion of high-risk results.",
+        "The review itself had no external funding."
+      ],
+      "weaknesses": [
+        "Only six investigator-initiated trials, all small, so the absence of a funding interaction is weak evidence of no funding effect.",
+        "Clinical success, neurological success and adjacent segment degeneration rest almost entirely on industry-funded trials.",
+        "Follow-up of the pooled datasets ranges from 24 to 120 months, with heavy attrition in the long-term reports.",
+        "The decision to reoperate was unblinded and may differ between a mobile and a fused segment.",
+        "The reoperation benefit differed by implant family (none seen for Discover, Kineflex-C or Activ-C), an exploratory finding.",
+        "Screening and extraction were assisted by a large language model, with human verification; English-language reports only.",
+        "The authors' own conflict-of-interest statement was not part of the text available in this run."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261508800",
+      "week": "2026-12-13",
+      "title": "Neurological Recovery in Baseline AIS Grade C Versus D Traumatic Central Cord Syndrome: A Systematic Review and Meta-Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13848122/",
+      "firstAuthor": "Oitment C",
+      "studyType": "Systematic review and meta-analysis (prognostic)",
+      "topic": "trauma",
+      "published": "2026-12-08",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "Prognostic review of whether baseline AIS grade C and D patients with traumatic central cord syndrome recover differently. Nine mostly small retrospective reports gave complete grade transitions for 98 grade C and 269 grade D patients. Most grade C patients gained one grade and stopped at D (pooled conversion to E 5.6%, with a very wide interval), whereas 62.6% of grade D patients reached E (OR for reaching E from C 0.083, 95% CI 0.019–0.37); no report broke hand recovery down by baseline grade, and surgical timing could not be pooled.",
+      "keyNumber": "OR 0.083",
+      "keyNumberCaption": "odds of reaching AIS E when starting from grade C instead of grade D (95% CI 0.019–0.37; very low certainty).",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Certainty (GRADE)",
+          "value": "Very low",
+          "tone": "bad"
+        },
+        {
+          "label": "Registration",
+          "value": "PROSPERO, but after the search",
+          "tone": "warn"
+        },
+        {
+          "label": "Confounding (QUIPS)",
+          "value": "High concern in all six cohorts",
+          "tone": "bad"
+        },
+        {
+          "label": "Sample",
+          "value": "98 grade C patients",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Keeps a one-grade gain apart from conversion to AIS E, which avoids the ceiling problem that muddles comparisons between C and D.",
+        "Duplicate screening, extraction and QUIPS risk-of-bias assessment, with GRADE.",
+        "The main odds ratio survives leaving out each report in turn.",
+        "Open about its own shortcomings, including the late registration and protocol deviations."
+      ],
+      "weaknesses": [
+        "Small retrospective cohorts and case series, mostly surgical and mostly from China, with varying definitions of central cord syndrome.",
+        "The timing of the baseline examination after injury was rarely reported, so early grading may be unstable.",
+        "Follow-up ran from 3 months to 2 years.",
+        "33 of 158 reports sought could not be obtained, and non-English articles were excluded.",
+        "The pooled estimate for grade C reaching E (0.2–62.4%) is too wide to use for an individual patient.",
+        "Says nothing reliable on timing of decompression or on hand function.",
+        "Funding and conflict-of-interest statements were not part of the text available in this run."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261516053",
+      "week": "2026-12-13",
+      "title": "Preoperative SGLT2 Inhibitor Prescription and One-Year Pseudarthrosis after Anterior Cervical Discectomy and Fusion in Patients with Type 2 Diabetes: A Matched Cohort Study with an Exploratory Early Postoperative Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844544/",
+      "firstAuthor": "Rice SW",
+      "studyType": "Retrospective matched cohort (TriNetX)",
+      "topic": "degenerative",
+      "published": "2026-12-07",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "TriNetX study of adults with type 2 diabetes undergoing a first ACDF, comparing those with an SGLT2 inhibitor prescription in the 6 months before surgery with matched patients without one (1,288 per group). Coded pseudarthrosis at one year was 4.7% with a prescription and 6.9% without (RR 0.68, 95% CI 0.49–0.94). An exploratory analysis of prescriptions in the first four postoperative weeks showed a larger difference (1.5% vs 4.8%) but is weakened by overlap of exposure and outcome windows.",
+      "keyNumber": "4.7% vs 6.9%",
+      "keyNumberCaption": "coded pseudarthrosis one year after ACDF with and without a preoperative SGLT2 inhibitor prescription (RR 0.68, 95% CI 0.49–0.94).",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Outcome",
+          "value": "ICD code, no imaging",
+          "tone": "bad"
+        },
+        {
+          "label": "Matching",
+          "value": "HbA1c, BMI, GLP-1 use included",
+          "tone": "good"
+        },
+        {
+          "label": "Operative detail",
+          "value": "Levels, graft, plate, BMP unknown",
+          "tone": "bad"
+        },
+        {
+          "label": "Precision",
+          "value": "Upper CI limit 0.94",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "Restricted to diabetic patients and matched on HbA1c, BMI, insulin and GLP-1 agonist use, with all standardised differences below 0.10.",
+        "Primary and exploratory analyses are clearly separated, and E-values are reported.",
+        "The authors say outright that the result does not justify starting the drug after ACDF, and note that an earlier TriNetX study is not independent confirmation."
+      ],
+      "weaknesses": [
+        "Pseudarthrosis is a billing code without radiographic confirmation; a 3.5–5.0% rate within 90 days suggests it also captures clinical suspicion.",
+        "Number of levels, graft type, plating and BMP use are not available and could not be balanced.",
+        "Exposure means a prescription record, with no information on adherence, dose or duration.",
+        "Revision or exploration of the fusion did not differ (2.2% vs 2.0% at one year), so the coded difference did not translate into reoperations.",
+        "The postoperative analysis is not a new-user design and its outcome window starts before exposure; the landmark analysis was underpowered.",
+        "Healthy-user and prescriber effects remain plausible; the E-value for the confidence limit is only 1.32.",
+        "Funding and conflict-of-interest statements were not part of the text available in this run."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261515672",
+      "week": "2026-12-13",
+      "title": "Association of Perioperative Suzetrigine Use With Opioid Utilization and Healthcare Outcomes Following Lumbar Fusion: A Propensity-Matched Analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844546/",
+      "firstAuthor": "Wang R",
+      "studyType": "Retrospective matched cohort (TriNetX)",
+      "topic": "degenerative",
+      "published": "2026-12-07",
+      "basis": "fulltext",
+      "pick": false,
+      "summary": "TriNetX US study of lumbar fusion for degenerative disease since the approval of suzetrigine (a NaV1.8 inhibitor), matching 434 patients with a suzetrigine record around the day of surgery to 434 without. An opioid record on days 2–90 was present in 58.5% against 77.6% (RR 0.75, 95% CI 0.69–0.83), with about half as many opioid-days; hospital admissions and emergency visits did not differ. No pain scores or opioid doses were available.",
+      "keyNumber": "58.5% vs 77.6%",
+      "keyNumberCaption": "patients with any opioid record on postoperative days 2–90, with and without perioperative suzetrigine (RR 0.75, 95% CI 0.69–0.83).",
+      "evidenceLevel": "III",
+      "quality": "C",
+      "qualityNotes": [
+        {
+          "label": "Outcome",
+          "value": "Opioid records, not dose or pain",
+          "tone": "bad"
+        },
+        {
+          "label": "Centre effect",
+          "value": "Users from 22 of 77 organisations",
+          "tone": "bad"
+        },
+        {
+          "label": "Matching",
+          "value": "35 covariates incl. prior opioids",
+          "tone": "good"
+        },
+        {
+          "label": "Follow-up",
+          "value": "90 days",
+          "tone": "warn"
+        }
+      ],
+      "strengths": [
+        "First multicentre look at this drug after lumbar fusion, reaching beyond the index stay.",
+        "Matching includes preoperative opioid use, chronic pain diagnoses and prior fusion.",
+        "The result is stable in opioid-naive patients, with a wider exposure window and in both age groups.",
+        "E-values and minimum detectable effects are reported, and the limitations section is unusually frank."
+      ],
+      "weaknesses": [
+        "Early adopters came from 22 of 77 organisations and centre could not be adjusted for, so the result may reflect local prescribing culture as much as the drug.",
+        "Opioid use means a prescription or order in the record; dose, dispensing and consumption are unknown.",
+        "No pain scores or functional outcomes, so it is unknown whether analgesia was equivalent.",
+        "Anterior or lateral approaches were much less common with suzetrigine (11.2% vs 28.9%), and open and minimally invasive surgery could not be told apart.",
+        "Recorded follow-up was shorter in controls, and admissions could not be classed as planned or unplanned.",
+        "Ninety days only, so nothing on persistent opioid use.",
+        "Funding and conflict-of-interest statements were not part of the text available in this run."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261508810",
+      "week": "2026-12-13",
+      "title": "Ultrasonic Bone Scalpel Versus Conventional Cutting Instruments in Spinal Surgery: A Meta-Analysis With Trial Sequential Analysis of Randomized Controlled Trials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177871/",
+      "firstAuthor": "Dastagir OZM",
+      "studyType": "Systematic review and meta-analysis of RCTs",
+      "topic": "technique",
+      "published": "2026-12-12",
+      "basis": "abstract",
+      "pick": false,
+      "summary": "Meta-analysis limited to randomised trials of the ultrasonic bone scalpel against drill, burr or osteotome in spinal decompression: six trials with 428 patients. Blood loss was lower with the ultrasonic scalpel (mean difference −53.7 mL, 95% CI −89.8 to −17.7), but trial sequential analysis showed the required information size had not been reached; operative time, dural injury, complications and neurological recovery did not differ, and certainty was low or very low throughout.",
+      "keyNumber": "−54 mL",
+      "keyNumberCaption": "mean difference in intraoperative blood loss with the ultrasonic scalpel (95% CI −89.8 to −17.7), not conclusive by trial sequential analysis.",
+      "evidenceLevel": "I",
+      "strengths": [
+        "Restricted to randomised trials, with RoB 2, GRADE and trial sequential analysis.",
+        "A pre-specified sensitivity analysis removes a trial with internally inconsistent reporting.",
+        "The conclusion is restrained and warns against reading the null results as equivalence."
+      ],
+      "weaknesses": [
+        "Only 428 patients in six trials, so every outcome other than blood loss is underpowered.",
+        "Dural injury and complication estimates are very imprecise (for example RR 0.51, 95% CI 0.14–1.88).",
+        "A 54 mL difference is of doubtful clinical weight in decompression surgery, and osteotomy for deformity is not addressed in the abstract.",
+        "Reviewed from the abstract only, because there is no PubMed Central copy yet, so trial details, funding and conflicts could not be checked and no quality grade is given."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261517806",
+      "week": "2026-12-13",
+      "title": "Psychological Distress and Psychosocial Burden After Operatively Managed Thoracolumbar Spinal Trauma: Correlates, Mediation, Network and Phenotype Analysis of 121 Patients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177897/",
+      "firstAuthor": "Srivastava S",
+      "studyType": "Cross-sectional study",
+      "topic": "trauma",
+      "published": "2026-12-12",
+      "basis": "abstract",
+      "pick": false,
+      "summary": "Single-centre Indian cross-sectional survey of 121 patients attending follow-up after surgery for thoracolumbar trauma, using a new Hindi four-domain questionnaire alongside the PHQ-9 and pain ratings. A positive depression screen (PHQ-9 of 10 or more) was found in 27.3% (95% CI 20.1–35.8); lower social support and more pain went with more distress after adjustment. The mediation, network and cluster analyses are presented by the authors as hypothesis-generating.",
+      "keyNumber": "27.3%",
+      "keyNumberCaption": "screened positive for depressive symptoms on the PHQ-9 at follow-up (33 of 121; 95% CI 20.1–35.8).",
+      "evidenceLevel": "IV",
+      "strengths": [
+        "Consecutive patients, an under-studied setting, and an established depression screen used alongside the new instrument.",
+        "False-discovery-rate control and sensitivity analyses for the regression results.",
+        "The authors themselves flag the instrument's agreement with the PHQ-9 as probably optimistic because items overlap."
+      ],
+      "weaknesses": [
+        "Cross-sectional, with patients at different stages of recovery, so no direction of effect can be inferred.",
+        "Only those who attended follow-up were assessed, and only 22 were AIS E at the time, so the sample is weighted towards neurological injury.",
+        "A new, not externally validated instrument; mediation, network and clustering on 121 patients are fragile.",
+        "Reviewed from the abstract only, because there is no PubMed Central copy yet, so methods, funding and conflicts could not be checked and no quality grade is given."
+      ]
+    },
+    {
+      "id": "10.1177-21925682261515721",
+      "week": "2026-12-13",
+      "title": "Corrigendum to \"Three-Dimensional Computed Tomography Navigation and Cage-Endplate Precision in L5-S1 Oblique Lateral Interbody Fusion: A Multicenter Propensity-Matched Study\"",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844539/",
+      "studyType": "Corrigendum",
+      "topic": "technique",
+      "published": "2026-12-06",
+      "basis": "listed",
+      "pick": false
     }
   ]
 }
