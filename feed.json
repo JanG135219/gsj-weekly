@@ -1460,7 +1460,12 @@
         "Length of stay combines hospital and ICU days, with one study entered twice.",
         "Newcastle-Ottawa ratings look generous for small retrospective cohorts.",
         "Funding and conflict statements were not in the text I could retrieve."
-      ]
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0651/13820085/64adf1242669/10.1177_21925682261513751-fig4.webp",
+        "caption": "Figure 4: forest plot of improvement by at least one ASIA grade, early versus late decompression.",
+        "credit": "Hadi et al., Global Spine Journal 2026, CC BY 4.0."
+      }
     },
     {
       "id": "10.1177-21925682261510314",
@@ -1571,7 +1576,12 @@
         "Statistics ignored the matched pairing, and dozens of comparisons were made without correction.",
         "Care outside participating organisations is invisible; fills are not consumption.",
         "Funding and conflict statements were not in the text I could retrieve."
-      ]
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/40d1/13833756/b4327156f3f0/10.1177_21925682261514383-fig1.webp",
+        "caption": "Figure 1: cumulative healthcare use and prescription filling after lumbar discectomy, by depression group.",
+        "credit": "Martinazzi et al., Global Spine Journal 2026, CC BY 4.0."
+      }
     },
     {
       "id": "10.1177-21925682261513722",
@@ -1680,7 +1690,12 @@
         "The four-stage framework is untested, and evidence that simulation transfers to theatre comes from one trial in medical students.",
         "Several of the training programmes described are run by the authors themselves.",
         "Funding and conflict statements were not in the text I could retrieve."
-      ]
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fdcf/13833750/5f80c5fc4247/10.1177_21925682261513736-fig1.webp",
+        "caption": "Figure 1: cases needed to gain operating-time efficiency compared with cases needed to lower complication risk.",
+        "credit": "Kim et al., Global Spine Journal 2026, CC BY 4.0."
+      }
     },
     {
       "id": "10.1177-21925682261515722",
@@ -1805,7 +1820,12 @@
         "The reoperation benefit differed by implant family (none seen for Discover, Kineflex-C or Activ-C), an exploratory finding.",
         "Screening and extraction were assisted by a large language model, with human verification; English-language reports only.",
         "The authors' own conflict-of-interest statement was not part of the text available in this run."
-      ]
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6a2a/13851789/40e3424870d5/10.1177_21925682261517220-fig2.webp",
+        "caption": "Figure 2: forest plots of reoperation after disc arthroplasty versus fusion, split by funding source.",
+        "credit": "Muthu et al., Global Spine Journal 2026, CC BY-NC-ND 4.0."
+      }
     },
     {
       "id": "10.1177-21925682261508800",
@@ -1859,7 +1879,12 @@
         "The pooled estimate for grade C reaching E (0.2–62.4%) is too wide to use for an individual patient.",
         "Says nothing reliable on timing of decompression or on hand function.",
         "Funding and conflict-of-interest statements were not part of the text available in this run."
-      ]
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fadd/13848122/4ac0b6553494/10.1177_21925682261508800-fig5.webp",
+        "caption": "Figure 5: odds of improving and of reaching AIS E, baseline grade C compared with D.",
+        "credit": "Oitment et al., Global Spine Journal 2026, CC BY-NC-ND 4.0."
+      }
     },
     {
       "id": "10.1177-21925682261516053",
