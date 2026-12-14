@@ -959,7 +959,8 @@
         "English-only questionnaire with no pilot or validation described.",
         "Many regional and subgroup tests without correction for multiplicity.",
         "The dose threshold answer came from only 62 surgeons, with a median of 8 MME per day that is hard to interpret."
-      ]
+      ],
+      "figureChecked": true
     },
     {
       "id": "10.1177-21925682261510676",
@@ -1237,7 +1238,8 @@
         "The effect is tiny and statistically significant mainly because of sample size; at 30 days the direction was reversed, with fewer events in the sleep apnoea group.",
         "Sleep apnoea and CPAP are identified from claims, with no severity or adherence, and undiagnosed apnoea sits in the control group.",
         "About 92% of cases were coded multilevel, far from usual practice, which raises doubt about the coding; many outcomes and subgroups with no correction."
-      ]
+      ],
+      "figureChecked": true
     },
     {
       "id": "10.1177-21925682261509576",
@@ -1521,7 +1523,8 @@
         "Wrist devices under-record cycling and similar activity; fear of movement, rehabilitation and comorbidity were not measured.",
         "Many outcomes and models without adjustment for multiple testing.",
         "Funding and conflict statements were not in the text I could retrieve."
-      ]
+      ],
+      "figureChecked": true
     },
     {
       "id": "10.1177-21925682261514383",
@@ -1764,7 +1767,12 @@
         "Fusion failure and revision analyses are unadjusted and rest on 17 and 4 events; patient-reported outcomes were not corrected for multiple testing.",
         "Twelve months of follow-up only.",
         "Funding and conflict-of-interest statements were not part of the text available in this run."
-      ]
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1f8a/13844547/50302e9a3e13/10.1177_21925682261516054-fig2.webp",
+        "caption": "Figure 2: CT examples of a steeply angled cage with endplate injury and later sinking, and of a flatter cage without injury.",
+        "credit": "Kumamaru et al., Global Spine Journal 2026, CC BY 4.0."
+      }
     },
     {
       "id": "10.1177-21925682261517220",
@@ -1991,7 +1999,12 @@
         "Recorded follow-up was shorter in controls, and admissions could not be classed as planned or unplanned.",
         "Ninety days only, so nothing on persistent opioid use.",
         "Funding and conflict-of-interest statements were not part of the text available in this run."
-      ]
+      ],
+      "figure": {
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/23a9/13844546/580a80e86851/10.1177_21925682261515672-fig2.webp",
+        "caption": "Figure 2: time to the first opioid prescription after surgery, days 2 to 90, in the matched pairs.",
+        "credit": "Wang et al., Global Spine Journal 2026, CC BY 4.0."
+      }
     },
     {
       "id": "10.1177-21925682261508810",
